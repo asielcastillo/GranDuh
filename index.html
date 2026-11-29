@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1846,6 +1848,96 @@
                 display: block;
             }
         }
+
+        /* 
+        MARCAS PARCEIRAS
+        */
+        .brands-section {
+            background: var(--bg-darker);
+            padding: 80px 20px;
+            border-top: 1px solid rgba(181, 126, 66, 0.1);
+            border-bottom: 1px solid rgba(181, 126, 66, 0.1);
+        }
+
+        .brands-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .brands-title {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        .brands-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .brand-item {
+            flex: 0 0 auto;
+            width: 160px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .brand-logo {
+            max-width: 140px;
+            max-height: 80px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            filter: grayscale(100%) brightness(1.8) opacity(0.5);
+            transition: var(--transition);
+        }
+
+        .brand-item:hover .brand-logo {
+            filter: grayscale(0%) brightness(1) opacity(1);
+            transform: scale(1.1);
+        }
+
+        /* Tablet: 3 por linha */
+        @media (max-width: 900px) {
+            .brands-grid {
+                gap: 30px;
+            }
+            .brand-item {
+                width: 140px;
+                height: 90px;
+            }
+            .brand-logo {
+                max-width: 120px;
+                max-height: 65px;
+            }
+        }
+
+        /* Mobile: 2 por linha */
+        @media (max-width: 480px) {
+            .brands-grid {
+                gap: 20px;
+            }
+            .brand-item {
+                width: 130px;
+                height: 80px;
+            }
+            .brand-logo {
+                max-width: 110px;
+                max-height: 55px;
+            }
+            .brands-title {
+                font-size: 1.5rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -2025,13 +2117,6 @@
         <!-- NOVO GRID DE FOTOS DOS BENEFÍCIOS -->
         <div class="benefits-photo-grid reveal">
             <div class="benefit-photo-card">
-                <img src="file/sala-lounge.jpeg" alt="Sala Lounge exclusiva">
-                <div class="benefit-photo-overlay">
-                    <h3 class="benefit-title">Sala Lounge</h3>
-                    <p class="benefit-text">Cabe até 20 pessoas • Climatizada • Mesas e cadeiras • TV Smart</p>
-                </div>
-            </div>
-            <div class="benefit-photo-card">
                 <img src="file/sala-experience8.jpeg" alt="Sala Experience">
                 <div class="benefit-photo-overlay">
                     <h3 class="benefit-title">Sala Experience</h3>
@@ -2068,6 +2153,34 @@
             </div>
         </div>
     </div>
+    </section>
+
+    <!-- ====== SEÇÃO: MARCAS PARCEIRAS ====== -->
+    <section class="brands-section" id="marcas-parceiras">
+        <div class="brands-container">
+            <span class="accent-text" style="text-align: center;">parceiros de confiança</span>
+            <h2 class="brands-title">Marcas que acreditam na Granduh</h2>
+            <div class="brands-grid">
+                <div class="brand-item">
+                    <img src="file/logo-sebrae.svg" alt="SEBRAE" class="brand-logo">
+                </div>
+                <div class="brand-item">
+                    <img src="file/logo-senac.svg" alt="SENAC" class="brand-logo">
+                </div>
+                <div class="brand-item">
+                    <img src="file/logo-bradesco.png" alt="Bradesco" class="brand-logo brand-bradesco">
+                </div>
+                <div class="brand-item">
+                    <img src="file/logo-lg.svg" alt="LG" class="brand-logo">
+                </div>
+                <div class="brand-item">
+                    <img src="file/logo-ifdp.svg" alt="IFDP" class="brand-logo">
+                </div>
+                <div class="brand-item">
+                    <img src="file/logo-ibba.png" alt="IBBA" class="brand-logo">
+                </div>
+            </div>
+        </div>
     </section>
 
 
