@@ -135,6 +135,22 @@ a{color:var(--champ)}:focus-visible{outline:3px solid var(--champ);outline-offse
     <tr><th scope="row">Organização</th><td data-l="Contratado à parte">Alinhar horários com cada empresa</td><td class="g" data-l="Na GRANDUH">Um só contato, da reserva ao encerramento</td></tr>
   </tbody></table>
 </div></section>
+<style>
+.emp{padding:72px 0}
+.emp .w{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:48px;align-items:center}
+.emp img{height:560px;object-position:50% 70%}
+.emp .t{display:flex;flex-direction:column;gap:24px}
+.emp dl{margin:0;border-top:1px solid var(--latao)}
+.emp dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:15px 0;border-bottom:1px solid #4a362a}
+.emp dt{font:500 18px/1.5 Jost,sans-serif;color:var(--champ)}
+.emp dd{margin:0}
+@media(max-width:820px){
+  .emp{padding:48px 0}
+  .emp .w{grid-template-columns:minmax(0,1fr);gap:34px}
+  .emp img{height:420px}
+  .emp dl div{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+</style>
 <section class="emp" id="empresas"><div class="w">
   <img src="file/tec1.jpeg" alt="Evento de empresa no salão, com convidados à mesa e apresentação no telão" width="1200" height="1600" loading="lazy">
   <div class="t">
