@@ -297,7 +297,7 @@ figure{margin:0}.gal img{height:360px}figcaption{padding-top:10px;font:400 17px/
     <img src="file/cozinha-gourmet4.jpeg" alt="Prato de massa com camarões servido à mesa, ao lado de uma garrafa de vinho" width="1200" height="1600" loading="lazy">
     <div class="p">
       <article><h3>Mary Duarte</h3><p class="c">CEO da GRANDUH, administradora e cerimonialista de alto padrão</p>
-        <p>Assinou a curadoria de eventos no Copacabana Palace, em 2023, e no Cristo Redentor. Na GRANDUH, une o olhar técnico de gestora à vivência de quem já conduziu centenas de celebrações.</p>
+        <p>Participou da curadoria de eventos do Copacabana Palace, em 2023, e do Cristo Redentor, programa de formação em eventos de alto padrão. Na GRANDUH, une o olhar técnico de gestora à vivência de quem já conduziu centenas de celebrações.</p>
         <dl><div><dt>eventos realizados na carreira</dt><dd>+ de 450</dd></div><div><dt>como cerimonialista</dt><dd>+ de 10 anos</dd></div></dl></article>
       <article><h3>Eduardo Guedes</h3><p class="c">Sócio da GRANDUH e esposo de Mary</p>
         <p>Atua na gastronomia desde 2014, quando se tornou dono de restaurante. Traz para a casa o conhecimento prático de quem cuida do ingrediente, da cozinha e do serviço até o prato chegar à mesa.</p></article>
@@ -308,19 +308,87 @@ figure{margin:0}.gal img{height:360px}figcaption{padding-top:10px;font:400 17px/
 <section class="gal" id="galeria"><div class="w"><h2>A casa em cada ocasião</h2><div class="g">
   <figure><img src="file/sala-experience2.jpeg" alt="Palestrante no salão, com projetor no teto e telão ao fundo" width="1200" height="1600" loading="lazy"><figcaption>Eventos de empresa</figcaption></figure>
   <figure><img src="file/sala-experience4.jpeg" alt="Salão decorado com balões azuis, flores e mesa posta" width="1200" height="1600" loading="lazy" style="object-position:50% 12%"><figcaption>Eventos sociais</figcaption></figure>
-  <figure><img src="file/cozinha-gourmet3.jpeg" alt="Buffet montado ao ar livre, com réchauds de metal e flores" width="1064" height="1600" loading="lazy"><figcaption>Buffet externo</figcaption></figure>
-  <figure><img src="file/cozinha-gourmet1.jpeg" alt="Sobremesa com creme, morango, hortelã e farofa crocante" width="1200" height="1600" loading="lazy"><figcaption>Gastronomia</figcaption></figure>
+  <figure><img src="file/cozinha-gourmet3.jpeg" alt="Buffet ao ar livre à noite: travessas de metal com arroz com amêndoas, saladas e pratos quentes sobre toalha verde" width="1064" height="1600" loading="lazy"><figcaption>Buffet externo</figcaption></figure>
+  <figure><img src="file/cozinha-gourmet1.jpeg" alt="Prato empratado servido à mesa: medalhão de carne sobre risoto, com brotos roxos e molho escuro"><figcaption>Gastronomia</figcaption></figure>
 </div></div></section>
+
 <style>
-.dep{padding:72px 0}.dep .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
-blockquote{margin:0}.dep .g p{font:500 clamp(30px,3.9vw,44px)/1.2 "Cormorant Garamond",Georgia,serif}
-cite{display:block;margin-top:14px;font:400 17px Jost,sans-serif;color:var(--champ)}.dep .m{display:grid;gap:30px}.dep .m blockquote{border-top:1px solid var(--latao);padding-top:20px}
-@media(max-width:820px){.dep{padding:48px 0}.dep .w{grid-template-columns:minmax(0,1fr);gap:40px}}
+.dep{padding:96px 0}
+.dep .cab{max-width:720px;display:grid;gap:16px;margin-bottom:48px}
+.dep .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px;align-items:start}
+.dep figure{margin:0;display:grid;gap:16px;align-content:start}
+.dep .mv{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--cafe2);border:1px solid #4a362a}
+.dep .mv img,.dep .mv video{width:100%;height:100%;object-fit:cover;display:block}
+.dep .mv video{background:#000}
+.dep .mv video:fullscreen,
+.dep .mv video:-webkit-full-screen,
+.dep .mv video:-moz-full-screen{width:100vw;height:100vh;object-fit:contain;object-position:50% 50%;background:#000}
+.dep .mv video::backdrop{background:#000}
+.dep blockquote{margin:0}
+.dep blockquote p{font:400 19px/1.45 Lora,Georgia,serif;color:var(--marfim)}
+.dep cite{display:block;margin-top:12px;font:400 15px/1.4 Jost,sans-serif;font-style:normal;color:var(--champ)}
+.dep cite span{display:block;margin-top:2px;font-size:14px;color:#9d8b78}
+.dep .txt{display:none}
+@media(hover:hover){
+  .dep figure.f .mv{transition:border-color .4s ease}
+  .dep figure.f .mv img{transition:transform .7s ease}
+  .dep figure.f .mv:hover{border-color:var(--latao)}
+  .dep figure.f .mv:hover img{transform:scale(1.04)}
+}
+@media(max-width:900px){
+  .dep{padding:64px 0}
+  .dep .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px}
+}
+@media(max-width:560px){
+  .dep .cab{margin-bottom:32px}
+  .dep .g{grid-template-columns:minmax(0,1fr);gap:34px}
+  .dep figure.f{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:center}
+  .dep figure.f blockquote p{font-size:16px;line-height:1.45}
+  .dep figure.f cite{margin-top:8px;font-size:14px}
+  .dep .txt{display:block}
+}
 </style>
-<section class="dep"><div class="w">
-  <blockquote class="g"><p>“Os sabores são impecáveis, a apresentação é sofisticada e o atendimento transmite acolhimento e organização.”</p><cite>Morgana Martins, encontro A Mesa com Morgana Martins</cite></blockquote>
-  <div class="m"><blockquote><p>“Ainda sem palavras que descrevam a noite de ontem.”</p><cite>@lgbrasil</cite></blockquote><blockquote><p>“Tudo lindo e delicioso.”</p><cite>@robertapahim</cite></blockquote></div>
+
+<section class="dep" id="depoimentos"><div class="w">
+  <div class="cab">
+    <h2>Na palavra de quem esteve aqui</h2>
+    <p>Depoimentos de clientes e convidados da GRANDUH.</p>
+  </div>
+  <div class="g">
+    <figure class="vd">
+      <div class="mv"><video controls preload="none" playsinline poster="file/poster-social-1.jpg" aria-label="Depoimento em vídeo de uma convidada da GRANDUH"><source src="file/prova-social-video.mp4" type="video/mp4"></video></div>
+      <figcaption><blockquote><p>“Foi o evento mais elogiado que já fiz. A atenção aos detalhes é impressionante.”</p></blockquote><cite>Depoimento em vídeo</cite></figcaption>
+    </figure>
+    <figure class="vd">
+      <div class="mv"><video controls preload="none" playsinline poster="file/poster-social-2.jpg" aria-label="Depoimento em vídeo de uma convidada da GRANDUH"><source src="file/prova-social-video2.mp4" type="video/mp4"></video></div>
+      <figcaption><blockquote><p>“Eu só aproveitei, eles cuidaram de tudo. Uma experiência sem preocupações.”</p></blockquote><cite>Depoimento em vídeo</cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social3.jpeg" alt="Mesa posta de um evento na GRANDUH" width="1200" height="1600" loading="lazy"></div>
+      <figcaption><blockquote><p>“Mesa posta simplesmente espetacular! Os sabores são impecáveis e o atendimento transmite acolhimento. Tudo pensado para encantar.”</p></blockquote><cite>Morgana Martins<span>encontro A Mesa com Morgana Martins</span></cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social1.jpeg" alt="Foto do evento publicada no Instagram da GRANDUH" width="1200" height="1600" loading="lazy" style="object-position:0% 50%"></div>
+      <figcaption><blockquote class="txt"><p>“Ainda sem palavras que descrevam a noite de ontem.”</p></blockquote><cite>@lgbrasil</cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social2.jpeg" alt="Foto do evento publicada no Instagram da GRANDUH" width="1200" height="1600" loading="lazy"></div>
+      <figcaption><blockquote class="txt"><p>“Simplesmente incrível.”</p></blockquote><cite>@lucineiaocker</cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social.jpeg" alt="Mesa de gastronomia servida em evento na GRANDUH" width="1200" height="1600" loading="lazy"></div>
+      <figcaption><blockquote class="txt"><p>“Tudo lindo e delicioso.”</p></blockquote><cite>@robertapahim</cite></figcaption>
+    </figure>
+  </div>
 </div></section>
+
+<script>
+(() => {
+  const v = document.querySelectorAll('.dep video');
+  v.forEach(x => x.addEventListener('play', () => v.forEach(o => { if (o !== x && !o.paused) o.pause(); })));
+})();
+</script>
+
 <style>
 .passos{background:var(--marfim);color:var(--cafe);padding:72px 0}.passos .w{display:grid;gap:36px}
 .passos ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.passos li{border-top:2px solid #8a6430;padding-top:18px}
