@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home1/asielc14/granduh.com/
+    - /bin/cp -R * $DEPLOYPATH
