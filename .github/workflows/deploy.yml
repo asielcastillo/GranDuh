@@ -3,7 +3,7 @@ name: Deploy para HostGator
 on:
   push:
     branches:
-      - main
+      - minha-branch
   workflow_dispatch:
 
 jobs:
