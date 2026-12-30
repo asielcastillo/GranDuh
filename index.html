@@ -1,2644 +1,562 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- ====== FAVICON ====== -->
-    <link rel="icon" type="image/png" href="file/Logo circular.png">
-    <link rel="apple-touch-icon" href="file/Logo circular2.png">
-    <link rel="shortcut icon" href="file/Logo circular3.png">
-
-    <!-- ====== SEO PRINCIPAL ====== -->
-    <title>Granduh Buffet | Buffet e Espaço para Eventos em Palmas - TO</title>
-    <meta name="description" content="Buffet e espaço para eventos em Palmas-TO. Gastronomia premium, ambiente sofisticado, decoração exclusiva e tecnologia. Agende seu evento personalizado.">
-    <meta name="keywords" content="buffet Palmas, buffet em Palmas TO, buffet evento Palmas, espaço para evento Palmas, Granduh buffet, evento corporativo Palmas, casamento Palmas, festa Palmas TO, catering Palmas, salão de festas Palmas">
-    <meta name="author" content="Granduh Buffet">
-    <meta name="robots" content="index, follow">
-    <meta name="language" content="Portuguese">
-    <meta name="revisit-after" content="7 days">
-
-    <!-- ====== SEO GEOGRÁFICO ====== -->
-    <meta name="geo.region" content="BR-TO">
-    <meta name="geo.placename" content="Palmas">
-    <meta name="geo.position" content="-10.1689;-48.3317">
-    <meta name="ICBM" content="-10.1689, -48.3317">
-
-    <!-- ====== CANONICAL ====== -->
-    <link rel="canonical" href="https://www.granduh.com/">
-
-    <!-- ====== OPEN GRAPH ====== -->
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:site_name" content="Granduh Buffet">
-    <meta property="og:title" content="Granduh Buffet | Buffet e Espaço para Eventos em Palmas - TO">
-    <meta property="og:description" content="Buffet e espaço para eventos em Palmas-TO. Gastronomia premium, ambiente sofisticado e tecnologia. Agende seu evento personalizado.">
-    <meta property="og:url" content="https://www.granduh.com/">
-    <meta property="og:image" content="https://www.granduhcafe.com.br/file/Logo circular.png">
-
-    <!-- ====== TWITTER ====== -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Granduh Buffet | Buffet e Espaço para Eventos em Palmas - TO">
-    <meta name="twitter:description" content="Buffet e espaço para eventos em Palmas-TO. Gastronomia premium, ambiente sofisticado e tecnologia.">
-    <meta name="twitter:image" content="https://www.granduh.com/file/Logo circular.png">
-
-    <!-- ====== SCHEMA.ORG ====== -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Restaurant",
-        "name": "Granduh Buffet",
-        "description": "Buffet e espaço para eventos em Palmas-TO. Gastronomia premium, ambiente sofisticado, decoração exclusiva e tecnologia audiovisual.",
-        "image": "https://www.granduh.com/file/Logo circular.png",
-        "url": "https://www.granduh.com/",
-        "telephone": "+5563992308945",
-        "priceRange": "$$",
-        "servesCuisine": "Brasileira, Gourmet, Buffet",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Palmas",
-            "addressRegion": "TO",
-            "addressCountry": "BR"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": -10.1689,
-            "longitude": -48.3317
-        },
-        "sameAs": [
-            "https://www.instagram.com/buffetgranduh/"
-        ]
-    }
-    </script>
-
-    <!-- ====== FONTS ====== -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-    <!-- ====== ICONS ====== -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-    <!-- ====== PRECONNECT + FONTS ====== -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-    <!-- ====== ICONS (Font Awesome 6.5.0 - mantida sua versão) ====== -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-    <style>
-        /* =============================================
-           VARIÁVEIS E RESET
-        ============================================= */
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-
-        :root {
-            --bronze: #B57E42;
-            --bronze-dark: #8C5E2A;
-            --bronze-light: #D4A054;
-            --cream: #F2E3BC;
-            --bg-dark: #1a1008;
-            --bg-darker: #0f0a05;
-            --card-bg: rgba(25, 18, 12, 0.6);
-            --card-border: rgba(255, 255, 255, 0.08);
-            --transition: 0.4s ease;
-            --navbar-height: 70px;
-        }
-
-
-        html { scroll-behavior: smooth; }
-
-
-        body {
-            font-family: 'Open Sans', sans-serif;
-            background-color: var(--bg-dark);
-            color: #fff;
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-
-
-        /* Tipografia de Destaque */
-        .accent-text {
-            font-family: 'Dancing Script', cursive;
-            color: var(--bronze-light);
-            font-size: 2rem;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-
-        /* =============================================
-        NAVBAR FIXO
-        ============================================= */
-        .navbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: var(--navbar-height);
-            background: rgba(10, 5, 2, 0.95);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(181, 126, 66, 0.15);
-            z-index: 1000;
-            display: flex;
-            align-items: center;
-            padding: 0 20px;
-            transition: height 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        /* Efeito scroll - navbar compacto */
-        .navbar.scrolled {
-            height: 60px;
-            background: rgba(5, 2, 1, 0.98);
-            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            width: 100%;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .nav-logo img {
-            height: 45px;
-            width: auto;
-            transition: height 0.3s ease;
-        }
-
-        .navbar.scrolled .nav-logo img {
-            height: 38px;
-        }
-
-        .nav-menu {
-            display: flex;
-            gap: 30px;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-menu a {
-            color: #fff;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1rem;
-            padding: 8px 12px;
-            border-radius: 8px;
-            transition: color 0.3s ease;
-            position: relative;
-        }
-
-        /* Underline animado no hover */
-        .nav-menu a::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 12px;
-            right: 12px;
-            height: 2px;
-            background: var(--bronze-light);
-            transform: scaleX(0);
-            transition: transform 0.3s ease;
-            border-radius: 2px;
-        }
-
-        .nav-menu a:hover {
-            color: var(--bronze-light);
-        }
-
-        .nav-menu a:hover::after {
-            transform: scaleX(1);
-        }
-
-        /* Botão CTA no navbar */
-        .nav-cta {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: linear-gradient(135deg, var(--bronze), var(--bronze-dark));
-            color: #fff;
-            text-decoration: none;
-            padding: 10px 24px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 0.9rem;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            box-shadow: 0 5px 15px rgba(181, 126, 66, 0.3);
-        }
-
-        .nav-cta:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(181, 126, 66, 0.5);
-        }
-
-        .hamburger {
-            display: none;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 1.8rem;
-            cursor: pointer;
-            z-index: 1100;
-            padding: 8px;
-            transition: transform 0.3s ease;
-        }
-
-        .hamburger.active {
-            transform: rotate(90deg);
-        }
-
-        .mobile-menu {
-            position: fixed;
-            top: var(--navbar-height);
-            left: 0;
-            width: 100%;
-            background: rgba(5, 2, 1, 0.98);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(181, 126, 66, 0.2);
-            padding: 20px;
-            transform: translateY(-120%);
-            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            z-index: 999;
-        }
-
-        .mobile-menu.open {
-            transform: translateY(0);
-        }
-
-        .mobile-menu ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-
-        .mobile-menu a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 1.2rem;
-            font-weight: 600;
-            padding: 14px 20px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            transition: background 0.3s, color 0.3s;
-            border-bottom: 1px solid rgba(181, 126, 66, 0.08);
-        }
-
-        .mobile-menu a:hover {
-            background: rgba(181, 126, 66, 0.15);
-            color: var(--bronze-light);
-        }
-
-        /* CTA no mobile */
-        .mobile-menu .nav-cta-mobile {
-            background: linear-gradient(135deg, var(--bronze), var(--bronze-dark));
-            color: #fff;
-            padding: 14px 24px;
-            border-radius: 50px;
-            justify-content: center;
-            margin-top: 15px;
-            border: none;
-            font-weight: 700;
-            box-shadow: 0 5px 15px rgba(181, 126, 66, 0.3);
-        }
-
-        /* Responsivo */
-        @media (max-width: 900px) {
-            .nav-menu,
-            .nav-cta {
-                display: none;
-            }
-            .hamburger {
-                display: block;
-            }
-        }
-
-
-        /* =============================================
-           HERO SECTION (TOPO + VÍDEO)
-        ============================================= */
-        .hero {
-            background-color: #000000 !important;
-            min-height: 100vh;
-            padding: 2rem;
-            display: grid;
-            grid-template-columns: 1.5fr 1fr;
-            gap: 6rem;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            width: 100%;
-            margin: 0;
-            padding-top: calc(var(--navbar-height) + 2rem); /* compensa navbar */
-        }
-
-
-        .reels-container {
-            position: relative;
-            width: 100%;
-            height: 600px;
-            max-width: 380px;
-            aspect-ratio: 9 / 16;
-            margin: 0 auto;
-        }
-
-
-        .reels-container video {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 20px;
-            display: block;
-            box-shadow: 0 30px 80px rgba(0,0,0,0.8);
-        }
-
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 500px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 24px;
-            text-align: center;
-        }
-
-        /* Fullscreen para vídeo do Hero (se for vertical 9:16) */
-        .reels-container video:fullscreen {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            background: #000;
-            aspect-ratio: 9 / 16;
-        }
-
-        .reels-container video:-webkit-full-screen {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            background: #000;
-            aspect-ratio: 9 / 16;
-        }
-
-        .reels-container video:-moz-full-screen {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            background: #000;
-            aspect-ratio: 9 / 16;
-        }
-
-        /* Desmutar o video do hero*/
-        .story-unmute-hint {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background: rgba(0,0,0,0.7);
-            color: var(--bronze-light);
-            padding: 12px 24px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            pointer-events: none;
-            z-index: 3;
-        }
-
-        .reels-container:hover .story-unmute-hint {
-            opacity: 1;
-        }
-
-
-        /* Botões */
-        .desktop-btn {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            align-items: center;
-            margin-top: 20px;
-        }
-
-
-        .mobile-hero-btn {
-            display: none;
-            flex-direction: column;
-            gap: 15px;
-            align-items: center;
-            order: 3; /* garante posição abaixo do vídeo no mobile */
-        }
-
-
-        .btn-gold-outline {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            padding: 16px 36px;
-            border: 2px solid var(--bronze);
-            color: var(--bronze-light);
-            border-radius: 50px;
-            font-size: 1.05rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            text-decoration: none;
-            transition: all 0.4s ease;
-            cursor: pointer;
-            background: transparent;
-        }
-
-
-        .btn-gold-outline:hover {
-            background: var(--bronze);
-            color: #fff;
-            box-shadow: 0 10px 25px rgba(181, 126, 66, 0.4);
-            transform: translateY(-3px);
-        }
-
-
-        /* =============================================
-        RESPONSIVIDADE OTIMIZADA - HERO SECTION
-        ============================================= */
-
-
-        /* MOBILE (até 480px) */
-        @media (max-width: 480px) {
-            .hero {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-                padding: 1rem;
-                padding-top: calc(var(--navbar-height) + 1rem);
-                flex-direction: column;
-            }
-
-
-            .benefits-photo-grid {
-                grid-template-columns: 1fr;
-                gap: 16px;
-            }
-           
-            .reels-container {
-                height: 400px;
-                max-width: 240px;
-                margin: 0 auto;
-                order: 2;
-            }
-           
-            .hero-content {
-                order: 1;
-                max-width: 100%;
-                padding: 0 0.5rem;
-                gap: 15px;
-            }
-           
-            .logo-image {
-                max-width: 150px;
-            }
-           
-            .accent-text {
-                font-size: 1.3rem;
-                margin-bottom: 8px;
-            }
-           
-            .hero-description {
-                font-size: 0.95rem;
-                max-width: 100%;
-            }
-           
-            .location-badge {
-                font-size: 0.75rem;
-                padding: 6px 14px;
-            }
-           
-            .btn-primary {
-                width: 100%;
-                max-width: 280px;
-                font-size: 0.95rem;
-                padding: 14px 24px;
-            }
-           
-            .agenda-limitada {
-                font-size: 0.7rem;
-                letter-spacing: 1px;
-            }
-
-
-            .desktop-btn {
-                display: none; /* esconde botão dentro do hero-content */
-            }
-
-
-            .mobile-hero-btn {
-                display: flex; /* mostra botão separado */
-            }
-        }
-
-
-        /* TABLET (481px a 768px) */
-        @media (min-width: 481px) and (max-width: 768px) {
-             .hero {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-                padding: 1rem;
-                padding-top: calc(var(--navbar-height) + 1rem);
-                flex-direction: column;
-            }
-
-
-            .benefits-photo-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 16px;
-            }
-           
-            .reels-container {
-                height: 500px;
-                max-width: 300px;
-                margin: 0 auto;
-                order: 2;
-            }
-           
-            .hero-content {
-                order: 1;
-                max-width: 100%;
-                gap: 18px;
-            }
-           
-            .logo-image {
-                max-width: 200px;
-            }
-           
-            .accent-text {
-                font-size: 1.6rem;
-                margin-bottom: 10px;
-            }
-           
-            .hero-description {
-                font-size: 1.05rem;
-                max-width: 100%;
-            }
-           
-            .location-badge {
-                font-size: 0.85rem;
-                padding: 8px 18px;
-            }
-           
-            .btn-primary {
-                width: 100%;
-                max-width: 320px;
-                font-size: 1rem;
-                padding: 16px 32px;
-            }
-           
-            .agenda-limitada {
-                font-size: 0.8rem;
-            }
-
-
-            .desktop-btn {
-                display: none;
-            }
-
-
-            .mobile-hero-btn {
-                display: flex;
-            }
-        }
-
-
-        /* TABLET GRANDE / DESKTOP PEQUENO (769px a 1024px) */
-        @media (min-width: 769px) and (max-width: 1024px) {
-            .hero {
-                grid-template-columns: 1.2fr 1fr;
-                gap: 3rem;
-                padding: 2.5rem;
-                padding-top: calc(var(--navbar-height) + 2.5rem);
-            }
-           
-            .reels-container {
-                height: 550px;
-                max-width: 340px;
-            }
-           
-            .hero-content {
-                max-width: 450px;
-                gap: 20px;
-            }
-           
-            .logo-image {
-                max-width: 240px;
-            }
-           
-            .accent-text {
-                font-size: 2rem;
-                margin-bottom: 12px;
-            }
-           
-            .hero-description {
-                font-size: 1.1rem;
-            }
-           
-            .location-badge {
-                font-size: 0.9rem;
-                padding: 8px 20px;
-            }
-           
-            .btn-primary {
-                font-size: 1.05rem;
-                padding: 16px 36px;
-            }
-           
-            .agenda-limitada {
-                font-size: 0.85rem;
-            }
-
-
-            .desktop-btn {
-                display: flex;
-            }
-
-
-            .mobile-hero-btn {
-                display: none;
-            }
-        }
-
-
-        /* DESKTOP (acima de 1024px) */
-        @media (min-width: 1025px) {
-            .hero {
-                grid-template-columns: 1.5fr 1fr;
-                gap: 4rem;
-                padding: 3rem;
-                padding-top: calc(var(--navbar-height) + 3rem);
-            }
-           
-            .reels-container {
-                height: 600px;
-                max-width: 380px;
-            }
-           
-            .hero-content {
-                max-width: 550px;
-                gap: 24px;
-            }
-           
-            .logo-image {
-                max-width: 280px;
-            }
-           
-            .accent-text {
-                font-size: 2rem;
-            }
-           
-            .hero-description {
-                font-size: 1.1rem;
-            }
-           
-            .location-badge {
-                font-size: 0.85rem;
-            }
-           
-            .btn-primary {
-                font-size: 1.1rem;
-            }
-
-
-            .desktop-btn {
-                display: flex;
-            }
-
-
-            .mobile-hero-btn {
-                display: none;
-            }
-        }
-
-
-        .logo-image { max-width: 280px; filter: drop-shadow(0 4px 15px rgba(0,0,0,0.5)); }
-
-
-        .hero-description {
-            font-size: 1.1rem;
-            color: rgba(255,255,255,0.85);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-
-        .location-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(181, 126, 66, 0.15);
-            border: 1px solid rgba(181, 126, 66, 0.3);
-            color: var(--bronze-light);
-            padding: 8px 20px;
-            border-radius: 30px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-
-        /* Botão Principal Pulsante */
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            background: linear-gradient(135deg, var(--bronze), var(--bronze-dark));
-            color: #fff;
-            text-decoration: none;
-            padding: 18px 36px;
-            border-radius: 50px;
-            font-size: 1.1rem;
-            font-weight: 700;
-            box-shadow: 0 10px 30px rgba(181, 126, 66, 0.4);
-            transition: var(--transition);
-            animation: pulse 2s infinite;
-            margin-top: 10px;
-        }
-
-
-        .btn-primary:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: 0 15px 40px rgba(181, 126, 66, 0.6);
-            animation: none;
-        }
-
-
-        .agenda-limitada {
-            font-size: 0.8rem;
-            color: var(--cream);
-            opacity: 0.8;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-top: -15px;
-        }
-
-
-        @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(181, 126, 66, 0.7); }
-            70% { box-shadow: 0 0 0 15px rgba(181, 126, 66, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(181, 126, 66, 0); }
-        }
-
-
-        /* =============================================
-           SEÇÕES GERAIS
-        ============================================= */
-        section {
-            padding: 80px 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-        }
-
-
-        .section-title {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 40px;
-            color: #fff;
-        }
-
-
-        .container {
-            max-width: 1100px;
-            width: 100%;
-        }
-
-
-        /* =============================================
-           PROVA SOCIAL (DEPOIMENTOS)
-        ============================================= */
-        .bg-alt { background-color: var(--bg-darker); }
-
-
-        /* =============================================
-        NOVA SEÇÃO: PROVA SOCIAL (ESTILO STORIES/REELS)
-        ============================================= */
-        .stories-container {
-            width: 100%;
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            gap: 20px;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            scroll-behavior: smooth;
-            -webkit-overflow-scrolling: touch;
-            padding: 20px 0 40px 0;
-            scrollbar-width: none;
-        }
-
-        .stories-container::-webkit-scrollbar {
-            display: none;
-        }
-
-
-        .story-card {
-            flex: 0 0 280px;
-            height: 500px;
-            border-radius: 24px;
-            overflow: hidden;
-            position: relative;
-            scroll-snap-align: center;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
-            border: 1px solid var(--card-border);
-            background: #000;
-            transition: transform var(--transition);
-        }
-
-
-        .story-card:hover {
-            transform: translateY(-10px);
-        }
-
-
-        .story-media {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-
-
-        .story-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.2) 50%, transparent 100%);
-            pointer-events: none;
-        }
-
-
-        .story-content {
-            position: absolute;
-            bottom: 50px; /* aumentar para dar espaço aos controles */
-            left: 0;
-            width: 100%;
-            padding: 25px 20px;
-            z-index: 2;
-        }
-
-
-        .story-content p {
-            color: #fff;
-            font-size: 0.95rem;
-            font-style: italic;
-            line-height: 1.4;
-            margin-bottom: 10px;
-        }
-
-
-        .story-icon {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: rgba(0,0,0,0.5);
-            backdrop-filter: blur(5px);
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            z-index: 2;
-        }
-
-        .story-author {
-            color: var(--bronze-light);
-            font-size: 0.75rem;
-            display: block;
-            margin-top: 5px;
-        }
-
-        .story-stars {
-            color: var(--bronze-light);
-            font-size: 0.8rem;
-            margin-top: 5px;
-        }
-
-        /* Ajustar posição do texto para não atrapalhar controles */
-
-        /* Hint de "Clique para ouvir" */
-        .story-unmute-hint {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background: rgba(0,0,0,0.7);
-            color: var(--bronze-light);
-            padding: 12px 24px;
-            border-radius: 50px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            pointer-events: none;
-            z-index: 3;
-        }
-
-        .story-card:hover .story-unmute-hint {
-            opacity: 1;
-        }
-
-        /* Fullscreen para vídeos story (proporção 9:16) */
-        .story-media:fullscreen {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            background: #000;
-            aspect-ratio: 9 / 16;
-        }
-
-        /* Webkit (Chrome, Safari) */
-        .story-media:-webkit-full-screen {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            background: #000;
-            aspect-ratio: 9 / 16;
-        }
-
-        /* Firefox */
-        .story-media:-moz-full-screen {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            background: #000;
-            aspect-ratio: 9 / 16;
-        }
-
-
-        /* =============================================
-        SEÇÃO 5: CARDS DE AUTORIDADE (LUXURY CARDS)
-        ============================================= */
-        .luxury-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 30px;
-            margin-top: 50px;
-            width: 100%;
-        }
-
-
-        .luxury-card {
-            background: linear-gradient(145deg, rgba(25, 18, 12, 0.8), rgba(15, 10, 5, 0.9));
-            border: 1px solid rgba(181, 126, 66, 0.15);
-            border-radius: 20px;
-            padding: 40px 30px;
-            text-align: center;
-            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-        }
-
-
-        .luxury-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: radial-gradient(circle at 50% 0%, rgba(181, 126, 66, 0.15), transparent 60%);
-            opacity: 0;
-            transition: opacity 0.5s ease;
-            pointer-events: none;
-        }
-
-
-        .luxury-card:hover {
-            transform: translateY(-10px);
-            border-color: rgba(181, 126, 66, 0.4);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 20px rgba(181, 126, 66, 0.1);
-        }
-
-
-        .luxury-card:hover::before {
-            opacity: 1;
-        }
-
-
-        .luxury-icon-wrapper {
-            width: 76px;
-            height: 76px;
-            margin: 0 auto 24px;
-            background: rgba(181, 126, 66, 0.08);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--bronze-light);
-            font-size: 1.8rem;
-            border: 1px solid rgba(181, 126, 66, 0.2);
-            transition: all 0.5s ease;
-        }
-
-
-        .luxury-card:hover .luxury-icon-wrapper {
-            transform: scale(1.1);
-            background: var(--bronze);
-            color: #fff;
-            border-color: var(--bronze);
-            box-shadow: 0 10px 20px rgba(181, 126, 66, 0.3);
-        }
-
-
-        .luxury-title {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #fff;
-            margin-bottom: 12px;
-            letter-spacing: 0.5px;
-        }
-
-
-        .luxury-text {
-            font-size: 0.9rem;
-            color: rgba(255,255,255,0.65);
-            line-height: 1.6;
-        }
-
-        /* =============================================
-        RESPONSIVE CSS GRID FOR BENEFITS
-        - Desktop: 3 columns
-        - Tablet: 2 columns
-        - Mobile: 1 column
-        ============================================= */
-
-        .benefits-photo-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-top: 50px;
-            width: 100%;
-        }
-
-        .benefit-photo-overlay {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            padding: 25px 20px 20px;
-            background: linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.4) 70%, transparent 100%);
-            text-align: center;
-            pointer-events: none;
-        }
-
-        .benefit-title {
-            font-size: 1.1rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            color: var(--bronze-light);
-            margin-bottom: 8px;
-        }
-
-        .benefit-text {
-            font-size: 0.8rem;
-            color: rgba(255,255,255,0.85);
-            line-height: 1.5;
-            margin: 0;
-        }
-
-        /* Desktop */
-        @media (min-width: 1024px) {
-            .benefits-photo-grid {
-            grid-template-columns: repeat(3, 1fr);
-        }
-        }
-
-        /* Tablet */
-        @media (min-width: 768px) and (max-width: 1023px) {
-            .benefits-photo-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-        }
-
-        /* Mobile */
-        @media (max-width: 767px) {
-            .benefits-photo-grid {
-            grid-template-columns: 1fr;
-        }
-        }
-
-
-        .benefit-photo-card {
-            position: relative;
-            border-radius: 16px;
-            overflow: hidden;
-            aspect-ratio: 1 / 1;
-            background: #1a1008;
-            border: 1px solid rgba(181, 126, 66, 0.15);
-            transition: transform 0.4s ease, box-shadow 0.4s ease;
-            cursor: pointer;
-        }
-
-
-        .benefit-photo-card img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            transition: transform 0.5s ease;
-        }
-
-
-        .benefit-photo-card:hover {
-            transform: scale(1.05);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 20px rgba(181, 126, 66, 0.2);
-            border-color: rgba(181, 126, 66, 0.4);
-        }
-
-
-        .benefit-photo-card:hover img {
-            transform: scale(1.1);
-        }
-
-
-        .benefit-photo-overlay {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            padding: 20px;
-            background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 100%);
-            color: #fff;
-            text-align: center;
-            pointer-events: none;
-        }
-
-
-        .benefit-photo-overlay span {
-            font-size: 1rem;
-            font-weight: 600;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            color: var(--bronze-light);
-        }
-
-
-       /* =============================================
-        SEÇÃO 6: CAFETERIA (PARALLAX + GLASSMORPHISM)
-        ============================================= */
-        .cafeteria-parallax {
-            position: relative;
-            width: 100%;
-            min-height: 600px;
-            background-image: url('file/fundo-3.jpeg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 80px 20px;
-        }
-
-
-        .cafeteria-parallax::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: rgba(15, 10, 5, 0.5);
-            z-index: 1;
-        }
-
-
-        .glass-card {
-            position: relative;
-            z-index: 2;
-            background: rgba(25, 18, 12, 0.45);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 60px 50px 100px 50px;
-            border-radius: 24px;
-            text-align: center;
-            max-width: 750px;
-            width: 100%;
-            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
-        }
-
-
-        .glass-card .accent-text {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-
-        .glass-card h2 {
-            font-size: 1.8rem;
-            font-weight: 300;
-            line-height: 1.5;
-            color: #fff;
-            margin-bottom: 35px;
-        }
-
-
-        .btn-gold-outline {
-            display: block !important;  /* Força ocupar a linha inteira */
-            width: 100%;
-            max-width: 300px;
-            margin: 30px auto 0 !important;  /* Centraliza e desce */
-            text-align: center;
-            align-items: center;
-            gap: 12px;
-            padding: 16px 36px;
-            border: 2px solid var(--bronze);
-            color: var(--bronze-light);
-            border-radius: 50px;
-            font-size: 1.05rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            text-decoration: none;
-            transition: all 0.4s ease;
-        }
-
-
-        .btn-gold-outline:hover {
-            background: var(--bronze);
-            color: #fff;
-            box-shadow: 0 10px 25px rgba(181, 126, 66, 0.4);
-            transform: translateY(-3px);
-        }
-
-
-        @media (max-width: 600px) {
-            .cafeteria-parallax { min-height: 500px; background-attachment: scroll; }
-            .glass-card { padding: 40px 25px; }
-            .glass-card h2 { font-size: 1.4rem; }
-            .btn-gold-outline { font-size: 0.9rem; padding: 14px 24px; }
-        }
-
-
-        /* =============================================
-           RESPONSIVO
-        ============================================= */
-        @media (max-width: 900px) {
-            .split-section { grid-template-columns: 1fr; text-align: center; gap: 30px; }
-            .section-title { font-size: 1.8rem; }
-            .feature-item { justify-content: center; text-align: center; flex-direction: column; }
-        }
-
-
-        /* =============================================
-        SEÇÃO 9: BANNER DE EXCLUSIVIDADE
-        ============================================= */
-        .exclusive-banner {
-            background: linear-gradient(135deg, rgba(25, 18, 12, 0.9), rgba(15, 10, 5, 0.95));
-            border: 1px solid rgba(181, 126, 66, 0.3);
-            border-radius: 24px;
-            padding: 60px 40px;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
-        }
-
-
-        .exclusive-banner::after {
-            content: '';
-            position: absolute;
-            top: -50%; right: -50%;
-            width: 200%; height: 200%;
-            background: radial-gradient(circle, rgba(181, 126, 66, 0.05) 0%, transparent 60%);
-            pointer-events: none;
-        }
-
-
-        .exclusive-banner h2 {
-            font-size: 2.2rem;
-            color: #fff;
-            margin-bottom: 20px;
-        }
-
-
-        .exclusive-banner p {
-            font-size: 1.1rem;
-            color: rgba(255,255,255,0.7);
-            margin-bottom: 15px;
-        }
-
-
-        .exclusive-banner .highlight {
-            display: inline-block;
-            margin-top: 15px;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--bronze-light);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        /* LIGHTBOX da galeria*/
-        .lightbox {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.95);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease, visibility 0.3s ease;
-            z-index: 1000;
-        }
-
-        .lightbox.active {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .lightbox-content {
-            position: relative;
-            width: 90%;
-            max-width: 800px;
-            max-height: 90vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .lightbox-image {
-            width: 100%;
-            height: auto;
-            max-height: 85vh;
-            object-fit: contain;
-            border-radius: 8px;
-        }
-
-        .lightbox-close {
-            position: absolute;
-            top: -40px;
-            right: 0;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 2.5rem;
-            cursor: pointer;
-            transition: transform 0.3s ease;
-            z-index: 1001;
-        }
-
-        .lightbox-close:hover {
-            transform: scale(1.2);
-        }
-
-        .lightbox-prev,
-        .lightbox-next {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(0, 0, 0, 0.6);
-            border: none;
-            color: #fff;
-            font-size: 2rem;
-            padding: 15px 20px;
-            cursor: pointer;
-            border-radius: 4px;
-            transition: background 0.3s ease;
-            z-index: 1001;
-        }
-
-        .lightbox-prev:hover,
-        .lightbox-next:hover {
-            background: rgba(0, 0, 0, 0.9);
-        }
-
-        .lightbox-prev {
-            left: 10px;
-        }
-
-        .lightbox-next {
-            right: 10px;
-        }
-
-        .lightbox-counter {
-            position: absolute;
-            bottom: -40px;
-            left: 50%;
-            transform: translateX(-50%);
-            color: #fff;
-            font-size: 0.9rem;
-            white-space: nowrap;
-        }
-
-        /* Desktop - AUMENTAR TAMANHO DAS FOTOS */
-        @media (min-width: 1025px) {
-            .gallery-item {
-                min-height: 290px;
-            }
-        }
-
-        /* Tablet */
-        @media (max-width: 1024px) {
-            .gallery-item {
-                flex: 0 0 calc(33.333% - 13px); /* 3 fotos por linha */
-            }
-        }
-
-        /* Mobile */
-        @media (max-width: 768px) {
-            .gallery-item {
-                flex: 0 0 calc(50% - 10px); /* 2 fotos por linha */
-            }
-
-            .lightbox-close {
-                top: 10px;
-                right: 10px;
-                font-size: 2rem;
-            }
-
-            .lightbox-prev,
-            .lightbox-next {
-                padding: 10px 15px;
-                font-size: 1.5rem;
-            }
-
-            .lightbox-counter {
-                bottom: 10px;
-                position: static;
-                transform: none;
-                margin-top: 20px;
-            }
-        }
-
-        /* =============================================
-        GALERIA FILTRÁVEL COMPLETA
-        ============================================= */
-        .gallery-filters {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 25px;  /* ← REDUZIDO de 40px para 25px */
-        }
-
-        .gallery-filter-section {
-            background: #EBE0D1;  /* ← MUDOU de var(--bg-dark) para beige */
-            padding: 80px 20px;
-        }
-
-        .gallery-filter-section .section-title {
-            color: #2a2a2a;  /* ← MUDOU de #fff para escuro */
-            margin-bottom: 30px;
-        }
-
-        /* Ajustar cor do contador e do accent-text */
-        .filter-count {
-            text-align: center;
-            color: rgba(42, 42, 42, 0.5);  /* ← MUDOU para escuro */
-            font-size: 0.85rem;
-            margin-top: 30px;
-        }
-
-        .gallery-filter-section .accent-text {
-            color: var(--bronze-dark);  /* ← bronze mais escuro pra contrastar com o beige */
-        }
-
-        .filter-btn {
-            padding: 10px 24px;
-            border: 2px solid var(--bronze);  /* ← Borda mais visível */
-            background: rgba(255, 255, 255, 0.6);  /* ← Fundo branco translúcido */
-            color: var(--bronze-dark);  /* ← Texto escuro NO BEIGE */
-            border-radius: 50px;
-            font-size: 0.95rem;  /* ← Aumentado de 0.9rem */
-            font-weight: 700;  /* ← Aumentado de 600 */
-            cursor: pointer;
-            transition: all 0.3s ease;
-            font-family: 'Open Sans', sans-serif;
-        }
-
-        .filter-btn:hover {
-            border-color: var(--bronze-dark);
-            color: #fff;  /* ← Texto branco no hover */
-            background: var(--bronze);  /* ← Fundo bronze no hover */
-        }
-
-        .filter-btn.active {
-            background: linear-gradient(135deg, var(--bronze), var(--bronze-dark));
-            color: #fff;
-            border-color: var(--bronze-dark);
-            box-shadow: 0 5px 15px rgba(181, 126, 66, 0.4);
-        }
-
-        .filter-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .filter-grid .gallery-item {
-            flex: none !important;
-            min-height: auto !important;
-            aspect-ratio: 1 / 1;
-            border-radius: 12px;
-            overflow: hidden;
-            position: relative;
-            cursor: pointer;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid rgba(181, 126, 66, 0.1);
-        }
-
-        .filter-grid .gallery-item:hover {
-            transform: scale(1.03);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-            border-color: rgba(181, 126, 66, 0.3);
-        }
-
-        .filter-grid .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-
-        .filter-grid .gallery-item:hover img {
-            transform: scale(1.1);
-        }
-
-        .filter-grid .gallery-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,0.5);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            pointer-events: none;
-        }
-
-        .filter-grid .gallery-item:hover .gallery-overlay {
-            opacity: 1;
-        }
-
-        .filter-grid .gallery-overlay i {
-            color: var(--bronze-light);
-            font-size: 2rem;
-        }
-
-        .filter-count {
-            text-align: center;
-            color: rgba(42, 42, 42, 0.6);
-            font-size: 0.85rem;
-            margin-top: 30px;
-        }
-
-        .filter-load-more {
-            display: flex;
-            justify-content: center;
-            margin-top: 30px;
-        }
-
-        .btn-load-more {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 14px 36px;
-            border: 2px solid var(--bronze);
-            background: rgba(255, 255, 255, 0.6);
-            color: var(--bronze-dark);
-            border-radius: 50px;
-            font-size: 0.95rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            cursor: pointer;
-            transition: all 0.4s ease;
-            font-family: 'Open Sans', sans-serif;
-        }
-
-        .btn-load-more:hover {
-            background: var(--bronze);
-            color: #fff;
-            box-shadow: 0 10px 25px rgba(181, 126, 66, 0.4);
-            transform: translateY(-3px);
-        }
-
-        /* Responsivo */
-        @media (max-width: 1024px) {
-            .filter-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 600px) {
-            .filter-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .gallery-filters {
-                gap: 8px;
-            }
-
-            .filter-btn {
-                padding: 8px 16px;
-                font-size: 0.8rem;
-            }
-        }
-
-
-        /* =============================================
-        FOOTER
-        ============================================= */
-        .elegant-footer {
-            background: var(--bg-darker);
-            padding: 60px 20px 0;
-            border-top: 1px solid rgba(181, 126, 66, 0.15);
-        }
-
-        .footer-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
-            gap: 40px;
-            padding-bottom: 50px;
-        }
-
-        .footer-col {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .footer-logo {
-            height: auto;
-            max-height: 60px;
-            max-width: 180px;
-            width: auto;
-            object-fit: contain;
-            border-radius: 8px;
-            padding: 8px 12px;
-        }
-
-        .footer-tagline {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            color: rgba(212, 160, 84, 0.9);
-            font-size: 1rem;
-            line-height: 1.7;
-            max-width: 250px;
-            font-weight: 400;
-            letter-spacing: 0.3px;
-        }
-
-        .footer-title {
-            color: var(--bronze-light);
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 8px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .footer-nav,
-        .footer-contact {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .footer-nav a,
-        .footer-contact a {
-            color: rgba(255, 255, 255, 0.7);
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: color 0.3s ease, padding-left 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .footer-nav a:hover,
-        .footer-contact a:hover {
-            color: var(--bronze-light);
-            padding-left: 5px;
-        }
-
-        .footer-contact a i {
-            color: var(--bronze);
-            font-size: 1rem;
-            width: 20px;
-            text-align: center;
-        }
-
-        .footer-cta-text {
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 0.9rem;
-            margin-bottom: 15px;
-            line-height: 1.6;
-        }
-
-        .footer-cta-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: linear-gradient(135deg, var(--bronze), var(--bronze-dark));
-            color: #fff;
-            text-decoration: none;
-            padding: 14px 28px;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 0.9rem;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            box-shadow: 0 5px 15px rgba(181, 126, 66, 0.3);
-            width: fit-content;
-        }
-
-        .footer-cta-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(181, 126, 66, 0.5);
-        }
-
-        .footer-divider {
-            max-width: 1200px;
-            margin: 0 auto;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, var(--bronze), transparent);
-            opacity: 0.4;
-        }
-
-        .footer-bottom {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 25px 0;
-            text-align: center;
-        }
-
-        .copyright {
-            color: rgba(255, 255, 255, 0.4);
-            font-size: 0.85rem;
-        }
-
-        /* Responsivo */
-        @media (max-width: 768px) {
-            .footer-container {
-                grid-template-columns: 1fr 1fr;
-                gap: 30px;
-            }
-            .footer-brand {
-                grid-column: 1 / -1;
-                text-align: center;
-                align-items: center;
-            }
-            .footer-tagline {
-                max-width: 100%;
-            }
-            .footer-cta-col {
-                grid-column: 1 / -1;
-                text-align: center;
-                align-items: center;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .footer-container {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            .footer-col {
-                align-items: center;
-            }
-            .footer-nav a:hover,
-            .footer-contact a:hover {
-                padding-left: 0;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .exclusive-banner { padding: 40px 20px; }
-            .exclusive-banner h2 { font-size: 1.6rem; }
-            .footer-links { flex-direction: column; gap: 15px; align-items: center; }
-            .footer-links a { width: 100%; justify-content: center; padding: 12px; background: rgba(255,255,255,0.02); }
-            .footer-divider { margin: 0 auto 30px; }
-            .elegant-footer { padding: 50px 15px 30px; }
-            .closing-title { font-size: 2.2rem; }
-            .closing-subtitle { font-size: 1rem; margin-bottom: 25px; }
-            .closing-call { margin-bottom: 30px; }
-        }
-
-
-        /* =============================================
-           NAVBAR RESPONSIVO
-        ============================================= */
-        @media (max-width: 768px) {
-            .nav-menu {
-                display: none;
-            }
-            .hamburger {
-                display: block;
-            }
-        }
-
-        /* 
-        MARCAS PARCEIRAS
-        */
-        .brands-section {
-            background: var(--bg-darker);
-            padding: 80px 20px;
-            border-top: 1px solid rgba(181, 126, 66, 0.1);
-            border-bottom: 1px solid rgba(181, 126, 66, 0.1);
-        }
-
-        .brands-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .brands-title {
-            font-size: 2rem;
-            color: #fff;
-            margin-bottom: 50px;
-            font-weight: 700;
-        }
-
-        .brands-grid {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 40px;
-        }
-
-        .brand-item {
-            flex: 0 0 auto;
-            width: 160px;
-            height: 100px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .brand-logo {
-            max-width: 140px;
-            max-height: 80px;
-            width: auto;
-            height: auto;
-            object-fit: contain;
-            filter: grayscale(100%) brightness(1.8) opacity(0.5);
-            transition: var(--transition);
-        }
-
-        .brand-item:hover .brand-logo {
-            filter: grayscale(0%) brightness(1) opacity(1);
-            transform: scale(1.1);
-        }
-
-        /* Tablet: 3 por linha */
-        @media (max-width: 900px) {
-            .brands-grid {
-                gap: 30px;
-            }
-            .brand-item {
-                width: 140px;
-                height: 90px;
-            }
-            .brand-logo {
-                max-width: 120px;
-                max-height: 65px;
-            }
-        }
-
-        /* Mobile: 2 por linha */
-        @media (max-width: 480px) {
-            .brands-grid {
-                gap: 20px;
-            }
-            .brand-item {
-                width: 130px;
-                height: 80px;
-            }
-            .brand-logo {
-                max-width: 110px;
-                max-height: 55px;
-            }
-            .brands-title {
-                font-size: 1.5rem;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRANDUH | Buffet e espaço para eventos em Palmas - TO</title>
+<meta name="description" content="Buffet e espaço em Palmas para eventos corporativos, casamentos, formaturas e aniversários de até 80 convidados. Também atendemos eventos externos. Agende sua visita.">
+<link rel="canonical" href="https://www.granduh.com/">
+<meta property="og:title" content="GRANDUH | Buffet e espaço para eventos em Palmas">
+<meta property="og:description" content="Espaço, tecnologia, gastronomia e equipe no mesmo lugar. Agende sua visita.">
+<meta property="og:image" content="https://www.granduh.com/file/sala-experience8.jpeg">
+<meta property="og:url" content="https://www.granduh.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--cafe:#241914;--cafe2:#33241c;--latao:#b48a4f;--champ:#d8bc88;--marfim:#f2e9da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:17px/1.65 Jost,sans-serif;letter-spacing:.01em}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(34px,4.6vw,50px)}h3{font-size:28px;color:var(--champ)}
+h3{font-size:28px;letter-spacing:.01em}
+p{margin:0;text-wrap:pretty}img{display:block;width:100%;object-fit:cover}
+a{color:var(--champ)}:focus-visible{outline:3px solid var(--champ);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding-inline:24px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:4px;background:var(--latao);color:#1c120d;font:500 18px/1.2 Jost,sans-serif;text-decoration:none;text-align:center;border:1px solid var(--latao)}
+.b:hover{background:var(--champ)}.b.o{background:none;color:var(--marfim)}.b.o:hover{background:var(--cafe2)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-
-    <!-- NAVBAR -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#inicio" class="nav-logo">
-                <img src="file/Logo4.png" alt="Granduh Café & Buffet">
-            </a>
-            <ul class="nav-menu">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#diferenciais">Diferenciais</a></li>
-                <li><a href="#galeria">Galeria</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-            <a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado%20na%20Granduh" class="nav-cta" target="_blank">
-                <i class="fab fa-whatsapp"></i> Agendar Evento
-            </a>
-            <button class="hamburger" id="hamburger" aria-label="Menu">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
-
-    <!-- MOBILE MENU -->
-    <div class="mobile-menu" id="mobile-menu">
-        <ul>
-            <li><a href="#inicio"><i class="fas fa-home"></i> Início</a></li>
-            <li><a href="#diferenciais"><i class="fas fa-star"></i> Diferenciais</a></li>
-            <li><a href="#galeria"><i class="fas fa-images"></i> Galeria</a></li>
-            <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
-            <li><a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado%20na%20Granduh" class="nav-cta-mobile" target="_blank"><i class="fab fa-whatsapp"></i> Agendar Evento</a></li>
-        </ul>
+<style>
+.topo{position:sticky;top:0;z-index:5;background:var(--cafe);border-bottom:1px solid #4a362a}
+.topo .w{display:flex;align-items:center;gap:28px;min-height:76px}
+.topo img{width:84px;height:auto}.topo nav{display:flex;gap:26px;margin-left:auto;font:400 17px Jost,sans-serif}
+.topo nav a{color:var(--marfim);text-decoration:none;padding:12px 0}.topo nav a:hover{color:var(--champ)}
+.topo .b{min-height:46px;padding:8px 20px;font-size:17px}
+@media(max-width:820px){.topo nav{display:none}.topo .b{margin-left:auto}}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr);min-height:560px;overflow:hidden}
+.hero>div{position:relative;z-index:2;padding:56px 48px 56px max(24px,calc((100vw - 1200px)/2 + 24px));display:flex;flex-direction:column;justify-content:center;gap:24px}
+.hero h1,.hero p,.hero .acoes,.hero small{max-width:560px}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--cafe) 0%,rgba(36,25,20,.94) 40%,rgba(36,25,20,.55) 62%,rgba(36,25,20,0) 85%)}
+.hero h1{font-size:clamp(39px,4.6vw,56px)}.hero img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-position:62% 55%}
+.hero small{font:400 16px/1.5 Jost,sans-serif;color:var(--champ)}
+@media(max-width:1100px){.hero::after{background:linear-gradient(90deg,var(--cafe) 0%,rgba(36,25,20,.95) 55%,rgba(36,25,20,.55) 100%)}}
+@media(max-width:820px){.hero{min-height:480px}.hero>div{padding:40px 24px;gap:18px}.hero .b{width:100%}}
+</style>
+<header class="topo"><div class="w">
+  <a href="#inicio" aria-label="GRANDUH, início"><img src="file/Logo4.png" alt="GRANDUH Buffet" width="990" height="778"></a>
+  <nav aria-label="Principal"><a href="#empresas">Empresas</a><a href="#sociais">Eventos sociais</a><a href="#externo">Buffet externo</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></nav>
+  <a class="b" href="#visita">Agendar visita</a>
+</div></header>
+<main id="inicio">
+<section class="hero">
+  <div>
+    <h1>Buffet e espaço para eventos de até 80 convidados em Palmas</h1>
+    <p>Espaço, tecnologia com operador, mesa posta, gastronomia e equipe no mesmo lugar. Você recebe seus convidados, e a casa cuida do evento.</p>
+    <div class="acoes"><a class="b" href="#visita">Agendar minha visita</a><a class="b o" href="#externo">Buffet para evento externo</a></div>
+    <small>Visitas com hora marcada, no Casa Bella Mall.</small>
+  </div>
+  <img src="file/sala-experience8.jpeg" alt="Salão da GRANDUH com mesas de madeira, parede de tijolos e mesa posta" width="1600" height="1200" fetchpriority="high">
+</section>
+<style>
+.marcas{background:var(--marfim);color:var(--cafe);padding:56px 0}
+.marcas .w{display:grid;gap:40px}
+.marcas .k{margin:0;font:500 13px/1 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a6430}
+.marcas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 32px;align-items:center}
+.marcas li{display:grid;place-items:center;height:clamp(120px,12vw,150px)}
+.marcas img{display:block;height:var(--h,90px);max-height:100%;width:auto;max-width:100%;object-fit:contain;transform:translateY(var(--y,0))}
+@media(max-width:900px){
+  .marcas{padding:48px 0}
+  .marcas ul{gap:36px 24px}
+  .marcas li{height:clamp(90px,14vw,120px)}
+  .marcas img{height:calc(var(--h,90px)*.8)}
+}
+@media(max-width:480px){
+  .marcas ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}
+  .marcas li{height:96px}
+  .marcas img{height:calc(var(--h,90px)*.62)}
+}
+</style>
+<section class="marcas"><div class="w">
+  <p class="k">Marcas que acreditam na GRANDUH</p>
+  <ul>
+    <li><img src="file/logo-ibba.png" alt="Itaú BBA" style="--h:75px"></li>
+    <li><img src="file/logo-bradesco.png" alt="Bradesco" style="--h:200px;--y:-20px"></li>
+    <li><img src="file/logo-sebrae.svg" alt="Sebrae" style="--h:120px"></li>
+    <li><img src="file/logo-senac.svg" alt="Senac" style="--h:130px"></li>
+    <li><img src="file/logo-lg.svg" alt="LG" style="--h:52px"></li>
+    <li><img src="file/logo-ifdp.svg" alt="IFDP" style="--h:120px;filter:brightness(0)"></li>
+  </ul>
+</div></section>
+<style>
+.valor{padding:72px 0;border-bottom:1px solid #4a362a}
+.valor .w{display:grid;gap:40px}
+.valor .cab{max-width:760px;display:grid;gap:16px}
+.valor table{width:100%;border-collapse:collapse}
+.valor th{text-align:left;font:500 18px/1.4 Jost,sans-serif;color:var(--champ);padding:16px 20px;vertical-align:top}
+.valor td{padding:16px 20px;vertical-align:top}
+.valor tr>*{border-bottom:1px solid #4a362a}
+.valor thead th{font-size:19px;border-bottom:1px solid var(--latao)}
+.valor .g{background:var(--marfim);color:var(--cafe);border-bottom-color:#d9c9b0}
+.valor thead .g{color:var(--cafe)}
+.valor th:first-child{padding-left:0;width:20%}
+.valor td:nth-child(2){width:36%}
+@media(max-width:700px){
+  .valor{padding:48px 0}
+  .valor .w{gap:26px}
+  .valor table,.valor tbody{display:block}
+  .valor thead{display:none}
+  .valor tbody{display:grid;gap:14px}
+  .valor tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:18px 14px;border:1px solid #4a362a;border-radius:8px}
+  .valor tr>*{border:0}
+  .valor tbody th{grid-column:1/-1;width:auto!important;font:500 21px/1.2 Jost,sans-serif;color:var(--champ);padding:0 0 12px;border-bottom:1px solid #3d2c22}
+  .valor td{display:block;width:auto!important;padding:12px;border:1px solid #4a362a;border-radius:6px;font:400 14px/1.5 Lora,Georgia,serif;color:#c9bcaa}
+  .valor td::before{content:attr(data-l);display:block;margin-bottom:7px;font:500 10px/1 Jost,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#9d8b78}
+  .valor .g{background:var(--marfim);color:var(--cafe);border-color:#d9c9b0}
+  .valor .g::before{color:#6f4f24}
+}
+@media(max-width:360px){
+  .valor td{font-size:13px;padding:10px}
+  .valor td::before{font-size:9px}
+}
+</style>
+<section class="valor" id="valor"><div class="w">
+  <div class="cab"><h2>Um evento completo, sem reunir vários fornecedores</h2><p>Ao comparar propostas, veja o que cada uma já inclui. Aqui, espaço, estrutura, gastronomia e equipe trabalham juntos.</p></div>
+  <table><thead><tr><th scope="col">No seu evento</th><th scope="col">Quando é contratado à parte</th><th scope="col" class="g">Na GRANDUH</th></tr></thead><tbody>
+    <tr><th scope="row">Espaço</th><td data-l="Contratado à parte">Procurar, visitar e alugar um salão</td><td class="g" data-l="Na GRANDUH">Salão climatizado para até 80 convidados, com estacionamento no mall</td></tr>
+    <tr><th scope="row">Tecnologia</th><td data-l="Contratado à parte">Alugar, transportar e montar equipamentos</td><td class="g" data-l="Na GRANDUH">Telão, data show, microfones e som ambiente, com operador da casa</td></tr>
+    <tr><th scope="row">Mesa</th><td data-l="Contratado à parte">Alugar louça, sousplat, guardanapos e arranjos</td><td class="g" data-l="Na GRANDUH">Mesa posta completa e arranjos da casa</td></tr>
+    <tr><th scope="row">Gastronomia</th><td data-l="Contratado à parte">Contratar buffet e equipe de serviço</td><td class="g" data-l="Na GRANDUH">Menu definido com você e equipe própria</td></tr>
+    <tr><th scope="row">Vinhos e drinks</th><td data-l="Contratado à parte">Somar mais um fornecedor</td><td class="g" data-l="Na GRANDUH">Sommelier e bar de drinks da própria casa, conforme a proposta</td></tr>
+    <tr><th scope="row">Organização</th><td data-l="Contratado à parte">Alinhar horários com cada empresa</td><td class="g" data-l="Na GRANDUH">Um só contato, da reserva ao encerramento</td></tr>
+  </tbody></table>
+</div></section>
+<style>
+.emp{padding:72px 0}
+.emp .w{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:48px;align-items:center}
+.emp img{height:560px;object-position:50% 70%}
+.emp .t{display:flex;flex-direction:column;gap:24px}
+.emp dl{margin:0;border-top:1px solid var(--latao)}
+.emp dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:15px 0;border-bottom:1px solid #4a362a}
+.emp dt{font:500 18px/1.5 Jost,sans-serif;color:var(--champ)}
+.emp dd{margin:0}
+@media(max-width:820px){
+  .emp{padding:48px 0}
+  .emp .w{grid-template-columns:minmax(0,1fr);gap:34px}
+  .emp img{height:420px}
+  .emp dl div{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+</style>
+<section class="emp" id="empresas"><div class="w">
+  <img src="file/tec1.jpeg" alt="Evento de empresa no salão, com convidados à mesa e apresentação no telão" width="1200" height="1600" loading="lazy">
+  <div class="t">
+    <h2>Sua empresa recebe. A GRANDUH cuida do resto.</h2>
+    <p>Reuniões, treinamentos, encontros com clientes, almoços e jantares. O salão já está equipado para a sua apresentação, com um profissional da nossa equipe na operação.</p>
+    <dl>
+      <div><dt>Tecnologia</dt><dd>Telão, data show, microfones e som ambiente, com operador da casa</dd></div>
+      <div><dt>À mesa</dt><dd>Mesa posta completa, arranjos e serviço à francesa</dd></div>
+      <div><dt>Gastronomia</dt><dd>Do café da manhã ao jantar, com menu definido para seus convidados</dd></div>
+      <div><dt>Vinhos</dt><dd>Sommelier da casa e harmonização com os pratos</dd></div>
+      <div><dt>Formato</dt><dd>Sala por 2 horas, 4 horas ou diária. Buffet a partir de 30 convidados</dd></div>
+      <div><dt>Contratação</dt><dd>Proposta por escrito e nota fiscal</dd></div>
+    </dl>
+    <div class="acoes"><a class="b" href="https://wa.me/5563992308945?text=Ol%C3%A1!%20Quero%20uma%20proposta%20para%20um%20evento%20da%20minha%20empresa%20no%20espa%C3%A7o%20GRANDUH." data-ev="proposta-empresa">Pedir proposta para empresa</a></div>
+  </div>
+</div></section>
+<style>
+.fmt{padding:72px 0}.fmt .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:48px}
+.fmt .cab{display:flex;flex-direction:column;gap:18px}.fmt ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--latao)}
+.fmt li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;padding:24px 0;border-bottom:1px solid #4a362a}
+@media(max-width:820px){.fmt{padding:48px 0}.fmt .w{grid-template-columns:minmax(0,1fr);gap:32px}.fmt li{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="fmt" id="formatos"><div class="w">
+  <div class="cab"><h2>Um formato para cada encontro</h2><p>Escolha o ponto de partida. A proposta é ajustada ao seu objetivo, horário e número de convidados.</p></div>
+  <ul>
+    <li><h3>Reunião e treinamento</h3><p>Sala por 2 horas, 4 horas ou diária, com equipamentos, mesas, cadeiras, café e água. O coffee break pode ser incluído.</p></li>
+    <li><h3>Café da manhã corporativo</h3><p>Para lançar um projeto, receber clientes ou reunir a liderança antes do expediente.</p></li>
+    <li><h3>Almoço ou jantar executivo</h3><p>Mesa posta, menu definido para seus convidados, serviço à francesa e harmonização de vinhos.</p></li>
+    <li><h3>Coquetel e confraternização</h3><p>Inaugurações, premiações, metas alcançadas e encontros de fim de ano.</p></li>
+    <li><h3>Agenda da empresa</h3><p>Contrato para quem recebe com frequência, com datas planejadas ao longo do ano.</p></li>
+  </ul>
+</div></section>
+<style>
+.caso{background:var(--cafe2);padding:72px 0}
+.caso .w{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:stretch}
+.caso figure{margin:0;display:flex;flex-direction:column;gap:14px;max-width:none}
+.caso figure img{flex:1;min-height:0;height:auto;aspect-ratio:auto;object-fit:cover;object-position:50% 45%}
+.caso figcaption{padding-top:12px;border-top:1px solid #4a362a;font:400 15px/1.4 Jost,sans-serif;color:#9d8b78}
+.caso .t{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:20px}
+.caso .k{margin:0;font:500 13px/1 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--champ)}
+.caso .t>p{max-width:46ch}
+.caso dl{margin:0;width:100%;border-top:1px solid var(--latao)}
+.caso dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid #4a362a}
+.caso dt{font:500 17px/1.5 Jost,sans-serif;color:var(--champ)}
+.caso dd{margin:0;color:#c9bcaa}
+.caso .b.o:hover{background:#3d2c22}
+@media(max-width:900px){
+  .caso{padding:48px 0}
+  .caso .w{grid-template-columns:minmax(0,1fr);gap:32px;align-items:start}
+  .caso figure img{flex:none;aspect-ratio:4/3;object-position:50% 45%}
+  .caso .b{width:100%}
+}
+@media(max-width:520px){
+  .caso dl div{grid-template-columns:minmax(0,1fr);gap:2px;padding:12px 0}
+}
+</style>
+<section class="caso"><div class="w">
+  <figure>
+    <img src="file/sala-experience.jpeg" alt="Encontro da Energisa no salão, com participantes à mesa e apresentação no telão" width="1200" height="1600" loading="lazy">
+    <figcaption>Encontro de equipe da Energisa, no salão da GRANDUH</figcaption>
+  </figure>
+  <div class="t">
+    <p class="k">Evento de empresa</p>
+    <h2>Assim a Energisa se reuniu aqui</h2>
+    <p>Um encontro de equipe com apresentação e conversa em grupo.</p>
+    <dl>
+      <div><dt>Montagem</dt><dd>Mesas em formato de U, para todos se verem</dd></div>
+      <div><dt>Estrutura</dt><dd>Projetor e telão prontos para o conteúdo</dd></div>
+      <div><dt>Serviço</dt><dd>Café e água ao alcance dos participantes</dd></div>
+    </dl>
+    <div class="acoes"><a class="b o" href="https://wa.me/5563992308945?text=Ol%C3%A1!%20Vi%20o%20encontro%20da%20Energisa%20no%20site%20e%20quero%20montar%20um%20evento%20para%20minha%20empresa." data-ev="caso-empresa">Montar um encontro como este</a></div>
+  </div>
+</div></section>
+<style>
+.duo{background:var(--cafe);padding:72px 0}
+.duo .w{display:grid;gap:56px}
+.duo article{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:56px;align-items:center}
+.duo article:nth-child(even){grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)}
+.duo article:nth-child(even) img{order:2}
+.duo img{aspect-ratio:4/5;max-height:420px;object-position:50% 50%!important}
+.duo .t{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.duo .t p{max-width:46ch}
+.duo h2{font-size:clamp(32px,3.6vw,42px)}
+@media(max-width:980px){
+  .duo article{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px}
+  .duo article:nth-child(even){grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+  .duo img{max-height:340px}
+}
+@media(max-width:820px){
+  .duo{padding:48px 0}
+  .duo .w{gap:44px}
+  .duo article,
+  .duo article:nth-child(even){grid-template-columns:minmax(0,1fr);gap:20px}
+  .duo article img,
+  .duo article:nth-child(even) img{order:0}
+  .duo img{width:100%;max-width:clamp(200px,72vw,300px);height:auto;max-height:none;aspect-ratio:4/5;justify-self:start}
+  .duo .b{width:100%}
+}
+</style>
+<section class="duo"><div class="w">
+  <article id="sociais">
+    <img src="file/eventos-sociais.jpeg" alt="Mesa posta com sousplat, guardanapo de tecido e arranjo verde" width="900" height="1600" loading="lazy" style="object-position:50% 58%">
+    <div class="t"><h2>Eventos sociais</h2><p>Casamentos intimistas, formaturas, aniversários, bodas e outras celebrações para até 80 convidados. O salão já vem com mesa posta e arranjos, e o menu é definido com você.</p>
+    <a class="b o" href="https://wa.me/5563992308945?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20um%20evento%20social%20no%20espa%C3%A7o%20GRANDUH." data-ev="social">Conversar sobre minha data</a></div>
+  </article>
+  <article id="externo">
+    <img src="file/cozinha-gourmet2.jpeg" alt="Buffet montado com saladas, pratos quentes em travessas de cobre e folhagens" width="1200" height="1600" loading="lazy" style="object-position:50% 72%">
+    <div class="t"><h2>Buffet no espaço que você escolher</h2><p>Levamos nossa gastronomia e equipe até a sua empresa, casa ou salão. A proposta detalha o que vai para o evento, de acordo com o local e o número de convidados.</p>
+    <a class="b o" href="https://wa.me/5563992308945?text=Ol%C3%A1!%20Quero%20uma%20proposta%20de%20buffet%20para%20evento%20externo." data-ev="externo">Pedir proposta de evento externo</a></div>
+  </article>
+</div></section>
+<style>
+.mais{padding:72px 0}.mais .w{display:grid;gap:36px}.mais ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px}.mais li{border-top:1px solid var(--latao);padding-top:18px;display:grid;gap:8px;align-content:start}
+@media(max-width:820px){.mais{padding:48px 0}.mais ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.mais ul{grid-template-columns:minmax(0,1fr);gap:26px}}
+</style>
+<section class="mais" id="detalhes"><div class="w"><h2>Detalhes que valorizam o seu evento</h2><ul>
+  <li><h3>Serviço à francesa</h3><p>Atendimento à mesa, no ritmo da conversa e da ocasião.</p></li>
+  <li><h3>Harmonização de vinhos</h3><p>Rótulos escolhidos pelo sommelier para acompanhar cada prato.</p></li>
+  <li><h3>Bar de drinks</h3><p>Coquetelaria da própria casa, para receber ou celebrar.</p></li>
+  <li><h3>Café colonial</h3><p>Uma mesa montada para manhãs e tardes em família ou em equipe.</p></li>
+  <li><h3>Decoração e DJ</h3><p>Parceiros indicados pela casa para completar a sua celebração.</p></li>
+  <li><h3>Café da manhã na caixa</h3><p>Para a empresa que quer receber bem sem sair da própria sede.</p></li>
+</ul></div></section>
+<style>
+.casa{padding:72px 0}.casa .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.8fr);gap:48px;align-items:center}
+.casa .t{display:flex;flex-direction:column;gap:22px}.casa img{height:480px;object-position:50% 62%}
+.gal{background:var(--cafe2);padding:72px 0}.gal .w{display:grid;gap:36px}.gal .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+figure{margin:0}.gal img{height:360px}figcaption{padding-top:10px;font:400 17px/1.4 Jost,sans-serif;color:var(--champ)}
+@media(max-width:900px){.gal .g{grid-template-columns:repeat(2,minmax(0,1fr))}.gal img{height:250px}}
+@media(max-width:820px){.casa,.gal{padding:48px 0}.casa .w{grid-template-columns:minmax(0,1fr);gap:34px}.casa img{height:400px}}
+</style>
+<style>
+.quem{padding:72px 0}.quem .w{display:grid;gap:48px}.quem .cab{max-width:780px;display:grid;gap:18px}
+.quem .g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.5fr);gap:48px;align-items:stretch}.quem img{height:100%;min-height:480px;object-position:50% 62%}
+.quem .p{display:grid;gap:40px;align-content:center}.quem article{border-top:1px solid var(--latao);padding-top:22px;display:grid;gap:12px}
+.quem h3{font-size:34px;color:var(--marfim)}.quem .c{font:400 18px/1.45 Jost,sans-serif;color:var(--champ)}
+.quem dl{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:18px 40px}.quem dl div{display:flex;flex-direction:column-reverse}.quem dd{margin:0;font:500 40px/1.1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;color:var(--champ)}.quem dt{font:400 16px Jost,sans-serif}
+@media(max-width:820px){.quem{padding:48px 0}.quem .g{grid-template-columns:minmax(0,1fr);gap:36px}.quem img{min-height:0;height:340px}}
+</style>
+<section class="quem" id="quem-somos"><div class="w">
+  <div class="cab"><h2>Quem recebe entende de eventos e de mesa</h2>
+    <p>A GRANDUH nasceu do encontro de duas trajetórias. Mary Duarte conhece cada etapa de um grande evento. Eduardo Guedes conhece a cozinha e a rotina de um restaurante. Juntos, criaram uma casa de hospitalidade e alta gastronomia.</p></div>
+  <div class="g">
+    <img src="file/cozinha-gourmet4.jpeg" alt="Prato de massa com camarões servido à mesa, ao lado de uma garrafa de vinho" width="1200" height="1600" loading="lazy">
+    <div class="p">
+      <article><h3>Mary Duarte</h3><p class="c">CEO da GRANDUH, administradora e cerimonialista de alto padrão</p>
+        <p>Participou da curadoria de eventos do Copacabana Palace, em 2023, e do Cristo Redentor, programa de formação em eventos de alto padrão. Na GRANDUH, une o olhar técnico de gestora à vivência de quem já conduziu centenas de celebrações.</p>
+        <dl><div><dt>eventos realizados na carreira</dt><dd>+ de 450</dd></div><div><dt>como cerimonialista</dt><dd>+ de 10 anos</dd></div></dl></article>
+      <article><h3>Eduardo Guedes</h3><p class="c">Sócio da GRANDUH e esposo de Mary</p>
+        <p>Atua na gastronomia desde 2014, quando se tornou dono de restaurante. Traz para a casa o conhecimento prático de quem cuida do ingrediente, da cozinha e do serviço até o prato chegar à mesa.</p></article>
+      <div class="acoes"><a class="b o" href="#visita">Conversar com a nossa equipe</a></div>
     </div>
-
-
-    <!-- HERO SECTION -->
-    <header class="hero" id="inicio">
-        <div class="reels-container">
-            <video autoplay muted loop playsinline controls preload="metadata" poster="file/poster-hero.jpg">
-                <source src="file/video-curto.mp4" type="video/mp4">
-                Seu navegador não suporta vídeos HTML5.
-            </video>
-            <!-- ADICIONAR ISSO AQUI -->
-            <div class="story-unmute-hint">Clique para ouvir</div>
-        </div>
-        <div class="hero-content reveal">
-            <img src="file/Logo4.png" alt="Granduh logo" class="logo-image">
-            <div>
-                <span class="accent-text">Onde encontraras experiências inesquecíveis.</span>
-                <p class="hero-description">Eventos personalizados com qualidade e elegância.</p>
-            </div>
-            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> Palmas, Tocantins</span>
-            <div class="desktop-btn">
-                <a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado" class="btn-primary">
-                    <i class="fab fa-whatsapp"></i> Quero meu evento personalizado
-                </a>
-                <span class="agenda-limitada">Agenda Limitada</span>
-            </div>
-        </div>
-        <div class="mobile-hero-btn">
-            <a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado" class="btn-primary">
-                <i class="fab fa-whatsapp"></i> Quero meu evento personalizado
-            </a>
-            <span class="agenda-limitada">Agenda Limitada</span>
-        </div>
-    </header>
-
-
-    <!-- PROVA SOCIAL -->
-    <section class="bg-alt">
-        <div class="container" style="max-width: 100%;">
-            <h2 class="section-title reveal">O que nossos clientes dizem</h2>
-            <div class="stories-container reveal">
-
-                <!-- STORY 1 (NOVA - IMAGEM NO INÍCIO) -->
-                <div class="story-card">
-                    <div class="story-icon"><i class="fas fa-camera"></i></div>
-                    <img src="file/prova-social1.jpeg" alt="Prova Social" class="story-media">
-                    <div class="story-overlay"></div>
-                    <div class="story-content">
-                        <p>"Ainda sem palavras que descrevam a noite de ontem. 😍"</p>
-                        <span class="story-author">@lgbrasil</span>
-                        <div class="story-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- STORY 2 (VÍDEO 1) -->
-                <div class="story-card">
-                    <div class="story-icon"><i class="fas fa-play"></i></div>
-                    <video class="story-media" muted playsinline controls preload="metadata" poster="file/poster-social-1.jpg">
-                        <source src="file/prova-social-video.mp4" type="video/mp4">
-                        Seu navegador não suporta vídeos HTML5.
-                    </video>
-                    <div class="story-overlay"></div>
-                    <div class="story-content">
-                        <p>"Foi o evento mais elogiado que já fiz. A atenção aos detalhes é impressionante."</p>
-                        <div style="color: var(--bronze-light); font-size: 0.8rem;">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                    <div class="story-unmute-hint">Clique para ouvir</div>
-                </div>
-
-                <!-- STORY 3 (IMAGEM - CASAMENTO) -->
-                <div class="story-card">
-                    <div class="story-icon"><i class="fas fa-camera"></i></div>
-                    <img src="file/prova-social2.jpeg" alt="Prova Social" class="story-media">
-                    <div class="story-overlay"></div>
-                    <div class="story-content">
-                        <p>"Simplesmente incrível 😋🤩"</p>
-                        <span class="story-author">@lucineiaocker</span>
-                        <div class="story-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- STORY 4 (IMAGEM - COMIDA) -->
-                <div class="story-card">
-                    <div class="story-icon"><i class="fas fa-camera"></i></div>
-                    <img src="file/prova-social.jpeg" alt="Prova Social" class="story-media">
-                    <div class="story-overlay"></div>
-                    <div class="story-content">
-                        <p>"Tudo lindo e delicioso 😍"</p>
-                        <span class="story-author">@robertapahim</span>
-                        <div class="story-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- STORY 5 (VÍDEO 2) -->
-                <div class="story-card">
-                    <div class="story-icon"><i class="fas fa-play"></i></div>
-                    <video class="story-media" muted playsinline controls preload="metadata" poster="file/poster-social-2.jpg">
-                        <source src="file/prova-social-video2.mp4" type="video/mp4">
-                        Seu navegador não suporta vídeos HTML5.
-                    </video>
-                    <div class="story-overlay"></div>
-                    <div class="story-content">
-                        <p>"Eu só aproveitei, eles cuidaram de tudo. Uma experiência sem preocupações."</p>
-                        <div style="color: var(--bronze-light); font-size: 0.8rem;">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                    <div class="story-unmute-hint">Clique para ouvir</div>
-                </div>
-
-                <!-- STORY 6 (NOVA - IMAGEM NO FIM) -->
-                <div class="story-card">
-                    <div class="story-icon"><i class="fas fa-camera"></i></div>
-                    <img src="file/prova-social3.jpeg" alt="Prova Social" class="story-media">
-                    <div class="story-overlay"></div>
-                    <div class="story-content">
-                        <p>"Mesa posta simplesmente espetacular! Os sabores são impecáveis e o atendimento transmite acolhimento. Tudo pensado para encantar."</p>
-                        <span class="story-author">Morgana Martins</span>
-                        <div class="story-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- SEÇÃO COMPLETA: Por que escolher a Granduh? (com grid de fotos adicionado) -->
-    <section style="position: relative; z-index: 1;" id="diferenciais">
-    <div class="container">
-        <span class="accent-text reveal" style="font-size: 1.5rem; text-align: center; width: 100%;">Excelência em cada detalhe</span>
-        <h2 class="section-title reveal" style="margin-bottom: 10px;">Por que escolher a Granduh?</h2>
-
-        <!-- NOVO GRID DE FOTOS DOS BENEFÍCIOS -->
-        <div class="benefits-photo-grid reveal">
-            <div class="benefit-photo-card">
-                <img src="file/sala-experience8.jpeg" alt="Sala Experience">
-                <div class="benefit-photo-overlay">
-                    <h3 class="benefit-title">Sala Experience</h3>
-                    <p class="benefit-text">Do social corporativo ao social • Data show • Telão • Som ambiente • Microfones • Climatizada • Lustres • Mesa posta</p>
-                </div>
-            </div>
-            <div class="benefit-photo-card">
-                <img src="file/local2.jpeg" alt="Localização privilegiada">
-                <div class="benefit-photo-overlay">
-                    <h3 class="benefit-title">Localização</h3>
-                    <p class="benefit-text">Casa Bella Mall • Amplo estacionamento</p>
-                </div>
-            </div>
-            <div class="benefit-photo-card">
-                <img src="file/decoracao2.jpeg" alt="Decoração premium">
-                <div class="benefit-photo-overlay">
-                    <h3 class="benefit-title">Decoração</h3>
-                    <p class="benefit-text">Mesa posta • Suplas • Guardanapo de tecido • Arranjo de mesa de convidados</p>
-                </div>
-            </div>
-            <div class="benefit-photo-card">
-                <img src="file/tec1.jpeg" alt="Tecnologia no evento">
-                <div class="benefit-photo-overlay">
-                    <h3 class="benefit-title">Tecnologia</h3>
-                    <p class="benefit-text">Telão • Datashow • Microfones • Caixa de som • Som ambiente embutido</p>
-                </div>
-            </div>
-            <div class="benefit-photo-card">
-                <img src="file/cozinha-gourmet2.jpeg" alt="Cozinha gourmet">
-                <div class="benefit-photo-overlay">
-                    <h3 class="benefit-title">Cozinha Gourmet</h3>
-                    <p class="benefit-text">Equipada para garantir o melhor da gastronomia em cada evento</p>
-                </div>
-            </div>
-        </div>
-    </div>
-    </section>
-
-    <!-- ====== SEÇÃO: MARCAS PARCEIRAS ====== -->
-    <section class="brands-section" id="marcas-parceiras">
-        <div class="brands-container">
-            <span class="accent-text" style="text-align: center;">parceiros de confiança</span>
-            <h2 class="brands-title">Marcas que acreditam na Granduh</h2>
-            <div class="brands-grid">
-                <div class="brand-item">
-                    <img src="file/logo-sebrae.svg" alt="SEBRAE" class="brand-logo">
-                </div>
-                <div class="brand-item">
-                    <img src="file/logo-senac.svg" alt="SENAC" class="brand-logo">
-                </div>
-                <div class="brand-item">
-                    <img src="file/logo-bradesco.png" alt="Bradesco" class="brand-logo brand-bradesco">
-                </div>
-                <div class="brand-item">
-                    <img src="file/logo-lg.svg" alt="LG" class="brand-logo">
-                </div>
-                <div class="brand-item">
-                    <img src="file/logo-ifdp.svg" alt="IFDP" class="brand-logo">
-                </div>
-                <div class="brand-item">
-                    <img src="file/logo-ibba.png" alt="IBBA" class="brand-logo">
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- CAFETERIA / CTA -->
-    <div class="cafeteria-parallax">
-        <div class="glass-card reveal">
-            <span class="accent-text">Experiência personalizada</span>
-            <h2>Eventos sob medida para o seu momento.</h2>
-            <p>Horários, formato e proposta definidos exclusivamente para você.</p>
-            <span class="highlight">Do intimista ao sofisticado.</span>
-           
-            <!-- BOTÃO AQUI -->
-            <a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado%20na%20Granduh" class="btn-gold-outline" style="margin-top: 30px;">
-                Agende seu Evento
-            </a>
-        </div>
-    </div>
-
-    <!-- GALERIA FILTRÁVEL COMPLETA -->
-    <section class="gallery-filter-section" id="galeria">
-        <div class="container">
-            <span class="accent-text reveal" style="font-size: 1.5rem; text-align: center; width: 100%;">Cada momento registrado</span>
-            <h2 class="section-title reveal">Galeria Completa</h2>
-            <div class="gallery-filters reveal">
-                <button class="filter-btn active" data-filter="all">Todas</button>
-                <button class="filter-btn" data-filter="gastronomia">Gastronomia</button>
-                <button class="filter-btn" data-filter="ambiente">Ambiente</button>
-                <button class="filter-btn" data-filter="decoracao">Decoração</button>
-                <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
-            </div>
-            <div class="filter-grid reveal" id="filter-grid">
-                <!-- Fotos renderizadas via JavaScript -->
-            </div>
-            <p class="filter-count" id="filter-count"></p>
-            <div class="filter-load-more">
-                <button class="btn-load-more" id="load-more-btn" style="display: none;">
-                    <i class="fas fa-plus"></i> Carregar mais fotos
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- RODAPÉ -->
-    <footer class="elegant-footer" id="contato">
-        <div class="footer-container">
-            
-            <!-- Coluna 1: Logo + frase -->
-            <div class="footer-col footer-brand">
-                <img src="file/Logo4.png" alt="Granduh Café & Buffet" class="footer-logo">
-                <p class="footer-tagline">Experiências memoráveis em eventos e gastronomia em Palmas-TO.</p>
-            </div>
-
-            <!-- Coluna 2: Navegação -->
-            <div class="footer-col">
-                <h4 class="footer-title">Navegação</h4>
-                <ul class="footer-nav">
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#diferenciais">Diferenciais</a></li>
-                    <li><a href="#galeria">Galeria</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </div>
-
-            <!-- Coluna 3: Contato -->
-            <div class="footer-col">
-                <h4 class="footer-title">Contato</h4>
-                <ul class="footer-contact">
-                    <li>
-                        <a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado%20na%20Granduh" target="_blank">
-                            <i class="fab fa-whatsapp"></i> (63) 99230-8945
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://maps.google.com/?q=Granduh+Café+Bistrô+Palmas+TO" target="_blank">
-                            <i class="fas fa-map-marker-alt"></i> Palmas - TO
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/buffetgranduh/" target="_blank">
-                            <i class="fab fa-instagram"></i> @buffetgranduh
-                        </a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Coluna 4: CTA -->
-            <div class="footer-col footer-cta-col">
-                <h4 class="footer-title">Vamos conversar?</h4>
-                <p class="footer-cta-text">Agende seu evento personalizado com a Granduh.</p>
-                <a href="https://wa.me/5563992308945?text=Olá!%20Gostaria%20de%20um%20evento%20personalizado%20na%20Granduh" class="footer-cta-btn" target="_blank">
-                    <i class="fab fa-whatsapp"></i> Agendar Agora
-                </a>
-            </div>
-
-        </div>
-
-        <!-- Linha dourada + Copyright -->
-        <div class="footer-divider"></div>
-        <div class="footer-bottom">
-            <div class="copyright">
-                &copy; <span id="current-year"></span> Granduh Café & Buffet. Todos os direitos reservados.
-            </div>
-        </div>
-    </footer>
-
-
-    <!-- SCRIPTS -->
-    <script>
-    // =============================================
-    // BLOCO 1: NAVBAR (scroll effect + mobile menu)
-    // =============================================
-    (function() {
-        try {
-            const navbar = document.getElementById('navbar');
-            const hamburgerBtn = document.getElementById('hamburger');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const mobileLinks = document.querySelectorAll('.mobile-menu a');
-            let menuOpen = false;
-
-            if (navbar) {
-                window.addEventListener('scroll', () => {
-                    if (window.scrollY > 50) {
-                        navbar.classList.add('scrolled');
-                    } else {
-                        navbar.classList.remove('scrolled');
-                    }
-                });
-            }
-
-            if (hamburgerBtn && mobileMenu) {
-                function openMenu() {
-                    mobileMenu.classList.add('open');
-                    hamburgerBtn.classList.add('active');
-                    hamburgerBtn.innerHTML = '<i class="fas fa-times"></i>';
-                    menuOpen = true;
-                }
-
-                function closeMenu() {
-                    mobileMenu.classList.remove('open');
-                    hamburgerBtn.classList.remove('active');
-                    hamburgerBtn.innerHTML = '<i class="fas fa-bars"></i>';
-                    menuOpen = false;
-                }
-
-                hamburgerBtn.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    if (menuOpen) { closeMenu(); } else { openMenu(); }
-                });
-
-                mobileLinks.forEach(link => {
-                    link.addEventListener('click', () => { closeMenu(); });
-                });
-
-                document.addEventListener('click', (e) => {
-                    if (menuOpen && !hamburgerBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
-                        closeMenu();
-                    }
-                });
-
-                document.addEventListener('keydown', (e) => {
-                    if (e.key === 'Escape' && menuOpen) { closeMenu(); }
-                });
-            }
-        } catch (err) {
-            console.log('Navbar JS:', err);
-        }
-    })();
-
-    // =============================================
-    // BLOCO 2: UNMUTE DOS VÍDEOS (hero + stories)
-    // =============================================
-    (function() {
-        try {
-            document.querySelectorAll('.reels-container video').forEach(video => {
-                video.addEventListener('click', () => {
-                    if (video.muted) {
-                        video.muted = false;
-                        const hint = video.closest('.reels-container').querySelector('.story-unmute-hint');
-                        if (hint) {
-                            hint.textContent = '🔊 Som ativado';
-                            hint.style.opacity = '1';
-                            setTimeout(() => { hint.style.opacity = '0'; }, 2000);
-                        }
-                    }
-                });
-            });
-
-            document.querySelectorAll('.story-card video').forEach(video => {
-                video.addEventListener('click', () => {
-                    if (video.muted) {
-                        video.muted = false;
-                        const hint = video.closest('.story-card').querySelector('.story-unmute-hint');
-                        if (hint) {
-                            hint.textContent = '🔊 Som ativado';
-                            hint.style.opacity = '1';
-                            setTimeout(() => { hint.style.opacity = '0'; }, 2000);
-                        }
-                    }
-                });
-            });
-        } catch (err) {
-            console.log('Unmute JS:', err);
-        }
-    })();
-
-    // =============================================
-    // BLOCO 3: SCROLL REVEAL + VIDEO OBSERVER
-    // =============================================
-    (function() {
-        try {
-            document.addEventListener('DOMContentLoaded', () => {
-                const reveals = document.querySelectorAll('.reveal');
-
-                const revealOnScroll = () => {
-                    const windowHeight = window.innerHeight;
-                    const elementVisible = 100;
-
-                    reveals.forEach((reveal) => {
-                        const elementTop = reveal.getBoundingClientRect().top;
-                        if (elementTop < windowHeight - elementVisible) {
-                            reveal.classList.add('active');
-                        }
-                    });
-                };
-
-                window.addEventListener('scroll', revealOnScroll);
-                revealOnScroll();
-            });
-
-            const videoObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    const video = entry.target.querySelector('video');
-                    if (!video) return;
-
-                    if (entry.isIntersecting) {
-                        video.play().catch(() => {});
-                    } else {
-                        video.pause();
-                    }
-                });
-            }, { threshold: 0.5 });
-
-            document.querySelectorAll('.story-card').forEach(card => {
-                videoObserver.observe(card);
-            });
-        } catch (err) {
-            console.log('Reveal/Observer JS:', err);
-        }
-    })();
-
-    // =============================================
-    // BLOCO 4: GALERIA FILTRÁVEL + LIGHTBOX INTEGRADO
-    // =============================================
-    (function() {
-        try {
-            // ---- FOTOS ----
-            const galleryPhotos = [];
-
-            // AMBIENTE - Sala Lounge (1)
-            galleryPhotos.push({ src: 'file/sala-lounge.jpeg', cat: 'ambiente' });
-
-            // AMBIENTE - Sala Experience (23)
-            galleryPhotos.push({ src: 'file/sala-experience.jpeg', cat: 'ambiente' });
-            for (let i = 1; i <= 22; i++) {
-                galleryPhotos.push({ src: 'file/sala-experience' + i + '.jpeg', cat: 'ambiente' });
-            }
-
-            // AMBIENTE - Local (3)
-            galleryPhotos.push({ src: 'file/local.jpeg', cat: 'ambiente' });
-            galleryPhotos.push({ src: 'file/local1.jpeg', cat: 'ambiente' });
-            galleryPhotos.push({ src: 'file/local2.jpeg', cat: 'ambiente' });
-
-            // GASTRONOMIA - Cozinha Gourmet (54)
-            galleryPhotos.push({ src: 'file/cozinha-gourmet.jpeg', cat: 'gastronomia' });
-            for (let i = 1; i <= 53; i++) {
-                galleryPhotos.push({ src: 'file/cozinha-gourmet' + i + '.jpeg', cat: 'gastronomia' });
-            }
-
-            // DECORAÇÃO (3)
-            galleryPhotos.push({ src: 'file/decoracao.jpeg', cat: 'decoracao' });
-            galleryPhotos.push({ src: 'file/decoracao1.jpeg', cat: 'decoracao' });
-            galleryPhotos.push({ src: 'file/decoracao2.jpeg', cat: 'decoracao' });
-
-            // TECNOLOGIA (5)
-            for (let i = 1; i <= 5; i++) {
-                galleryPhotos.push({ src: 'file/tec' + i + '.jpeg', cat: 'tecnologia' });
-            }
-
-            // ---- CRIAR LIGHTBOX NO BODY ----
-            if (!document.querySelector('.lightbox')) {
-                const lightboxHTML = '<div class="lightbox" id="lightbox">' +
-                    '<div class="lightbox-content">' +
-                        '<button class="lightbox-close" aria-label="Fechar">&times;</button>' +
-                        '<img class="lightbox-image" src="" alt="Foto Granduh">' +
-                        '<button class="lightbox-prev" aria-label="Foto anterior">&#10094;</button>' +
-                        '<button class="lightbox-next" aria-label="Próxima foto">&#10095;</button>' +
-                        '<div class="lightbox-counter">' +
-                            '<span class="lightbox-current">1</span> / <span class="lightbox-total">1</span>' +
-                        '</div>' +
-                    '</div>' +
-                '</div>';
-                document.body.insertAdjacentHTML('beforeend', lightboxHTML);
-            }
-
-            // ---- ELEMENTOS DOM ----
-            const filterGrid = document.getElementById('filter-grid');
-            const filterCount = document.getElementById('filter-count');
-            const loadMoreBtn = document.getElementById('load-more-btn');
-
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImage = document.querySelector('.lightbox-image');
-            const lightboxClose = document.querySelector('.lightbox-close');
-            const lightboxPrev = document.querySelector('.lightbox-prev');
-            const lightboxNext = document.querySelector('.lightbox-next');
-            const lightboxCurrent = document.querySelector('.lightbox-current');
-            const lightboxTotal = document.querySelector('.lightbox-total');
-
-            // ---- ESTADO ----
-            let currentFilter = 'all';
-            let visibleCount = 0;
-            const photosPerLoad = 24;
-
-            let currentLightboxPhotos = [];
-            let currentLightboxIndex = 0;
-
-            // ---- FUNÇÕES ----
-            function getFilteredPhotos() {
-                return currentFilter === 'all'
-                    ? galleryPhotos
-                    : galleryPhotos.filter(function(p) { return p.cat === currentFilter; });
-            }
-
-            function renderFilterGallery(append) {
-                if (!filterGrid) return;
-                const photos = getFilteredPhotos();
-
-                if (!append) {
-                    filterGrid.innerHTML = '';
-                    visibleCount = 0;
-                }
-
-                const photosToShow = photos.slice(visibleCount, visibleCount + photosPerLoad);
-
-                photosToShow.forEach(function(photo) {
-                    const item = document.createElement('div');
-                    item.className = 'gallery-item';
-                    item.setAttribute('data-category', photo.cat);
-                    item.innerHTML = '<img src="' + photo.src + '" alt="Galeria Granduh" loading="lazy" decoding="async">' +
-                        '<div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>';
-
-                    // Click abre o lightbox com a foto clicada
-                    item.addEventListener('click', function() {
-                        openLightbox(photo.src, photos);
-                    });
-
-                    filterGrid.appendChild(item);
-                });
-
-                visibleCount += photosToShow.length;
-
-                if (filterCount) {
-                    filterCount.textContent = visibleCount + ' de ' + photos.length + ' fotos';
-                }
-                if (loadMoreBtn) {
-                    loadMoreBtn.style.display = visibleCount < photos.length ? 'inline-flex' : 'none';
-                }
-            }
-
-            // ---- LIGHTBOX ----
-            function openLightbox(src, photos) {
-                currentLightboxPhotos = photos;
-                currentLightboxIndex = photos.findIndex(function(p) { return p.src === src; });
-
-                if (currentLightboxIndex === -1) currentLightboxIndex = 0;
-
-                if (lightboxImage) { lightboxImage.src = src; }
-                if (lightboxCurrent) { lightboxCurrent.textContent = currentLightboxIndex + 1; }
-                if (lightboxTotal) { lightboxTotal.textContent = currentLightboxPhotos.length; }
-                if (lightbox) {
-                    lightbox.classList.add('active');
-                    document.body.style.overflow = 'hidden';
-                }
-            }
-
-            function closeLightbox() {
-                if (lightbox) {
-                    lightbox.classList.remove('active');
-                    document.body.style.overflow = '';
-                }
-            }
-
-            function nextPhoto() {
-                if (currentLightboxPhotos.length === 0) return;
-                currentLightboxIndex = (currentLightboxIndex + 1) % currentLightboxPhotos.length;
-                if (lightboxImage) { lightboxImage.src = currentLightboxPhotos[currentLightboxIndex].src; }
-                if (lightboxCurrent) { lightboxCurrent.textContent = currentLightboxIndex + 1; }
-            }
-
-            function prevPhoto() {
-                if (currentLightboxPhotos.length === 0) return;
-                currentLightboxIndex = (currentLightboxIndex - 1 + currentLightboxPhotos.length) % currentLightboxPhotos.length;
-                if (lightboxImage) { lightboxImage.src = currentLightboxPhotos[currentLightboxIndex].src; }
-                if (lightboxCurrent) { lightboxCurrent.textContent = currentLightboxIndex + 1; }
-            }
-
-            // ---- LIGHTBOX EVENTS ----
-            if (lightboxClose) { lightboxClose.addEventListener('click', closeLightbox); }
-            if (lightboxNext) { lightboxNext.addEventListener('click', nextPhoto); }
-            if (lightboxPrev) { lightboxPrev.addEventListener('click', prevPhoto); }
-
-            if (lightbox) {
-                lightbox.addEventListener('click', function(e) {
-                    if (e.target === lightbox) { closeLightbox(); }
-                });
-            }
-
-            document.addEventListener('keydown', function(e) {
-                if (!lightbox || !lightbox.classList.contains('active')) return;
-                if (e.key === 'Escape') { closeLightbox(); }
-                if (e.key === 'ArrowRight') { nextPhoto(); }
-                if (e.key === 'ArrowLeft') { prevPhoto(); }
-            });
-
-            // ---- FILTROS ----
-            document.querySelectorAll('.filter-btn').forEach(function(btn) {
-                btn.addEventListener('click', function() {
-                    document.querySelectorAll('.filter-btn').forEach(function(b) {
-                        b.classList.remove('active');
-                    });
-                    btn.classList.add('active');
-                    currentFilter = btn.dataset.filter;
-                    renderFilterGallery(false);
-                });
-            });
-
-            // ---- CARREGAR MAIS ----
-            if (loadMoreBtn) {
-                loadMoreBtn.addEventListener('click', function() { renderFilterGallery(true); });
-            }
-
-            // ---- INICIALIZAR ----
-            renderFilterGallery(false);
-        } catch (err) {
-            console.log('Galeria JS:', err);
-        }
-    })();
-
-    // =============================================
-    // BLOCO 5: ANO DINÂMICO NO COPYRIGHT
-    // =============================================
-    (function() {
-        try {
-            var yearEl = document.getElementById('current-year');
-            if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
-        } catch (err) {
-            console.log('Year JS:', err);
-        }
-    })();
+  </div>
+</div></section>
+<section class="gal" id="galeria"><div class="w"><h2>A casa em cada ocasião</h2><div class="g">
+  <figure><img src="file/sala-experience2.jpeg" alt="Palestrante no salão, com projetor no teto e telão ao fundo" width="1200" height="1600" loading="lazy"><figcaption>Eventos de empresa</figcaption></figure>
+  <figure><img src="file/sala-experience4.jpeg" alt="Salão decorado com balões azuis, flores e mesa posta" width="1200" height="1600" loading="lazy" style="object-position:50% 12%"><figcaption>Eventos sociais</figcaption></figure>
+  <figure><img src="file/cozinha-gourmet3.jpeg" alt="Buffet ao ar livre à noite: travessas de metal com arroz com amêndoas, saladas e pratos quentes sobre toalha verde" width="1064" height="1600" loading="lazy"><figcaption>Buffet externo</figcaption></figure>
+  <figure><img src="file/cozinha-gourmet1.jpeg" alt="Prato empratado servido à mesa: medalhão de carne sobre risoto, com brotos roxos e molho escuro"><figcaption>Gastronomia</figcaption></figure>
+</div></div></section>
+
+<style>
+.dep{padding:96px 0}
+.dep .cab{max-width:720px;display:grid;gap:16px;margin-bottom:48px}
+.dep .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px;align-items:start}
+.dep figure{margin:0;display:grid;gap:16px;align-content:start}
+.dep .mv{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--cafe2);border:1px solid #4a362a}
+.dep .mv img,.dep .mv video{width:100%;height:100%;object-fit:cover;display:block}
+.dep .mv video{background:#000}
+.dep .mv video:fullscreen,
+.dep .mv video:-webkit-full-screen,
+.dep .mv video:-moz-full-screen{width:100vw;height:100vh;object-fit:contain;object-position:50% 50%;background:#000}
+.dep .mv video::backdrop{background:#000}
+.dep blockquote{margin:0}
+.dep blockquote p{font:400 19px/1.45 Lora,Georgia,serif;color:var(--marfim)}
+.dep cite{display:block;margin-top:12px;font:400 15px/1.4 Jost,sans-serif;font-style:normal;color:var(--champ)}
+.dep cite span{display:block;margin-top:2px;font-size:14px;color:#9d8b78}
+.dep .txt{display:none}
+@media(hover:hover){
+  .dep figure.f .mv{transition:border-color .4s ease}
+  .dep figure.f .mv img{transition:transform .7s ease}
+  .dep figure.f .mv:hover{border-color:var(--latao)}
+  .dep figure.f .mv:hover img{transform:scale(1.04)}
+}
+@media(max-width:900px){
+  .dep{padding:64px 0}
+  .dep .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px}
+}
+@media(max-width:560px){
+  .dep .cab{margin-bottom:32px}
+  .dep .g{grid-template-columns:minmax(0,1fr);gap:34px}
+  .dep figure.f{grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:center}
+  .dep figure.f blockquote p{font-size:16px;line-height:1.45}
+  .dep figure.f cite{margin-top:8px;font-size:14px}
+  .dep .txt{display:block}
+}
+</style>
+
+<section class="dep" id="depoimentos"><div class="w">
+  <div class="cab">
+    <h2>Na palavra de quem esteve aqui</h2>
+    <p>Depoimentos de clientes e convidados da GRANDUH.</p>
+  </div>
+  <div class="g">
+    <figure class="vd">
+      <div class="mv"><video controls preload="none" playsinline poster="file/poster-social-1.jpg" aria-label="Depoimento em vídeo de @anamu.psi da GRANDUH"><source src="file/prova-social-video.mp4" type="video/mp4"></video></div>
+      <figcaption><blockquote><p>“Foi o evento mais elogiado que já fiz. A atenção aos detalhes é impressionante.”</p></blockquote><cite>@anamu.psi</cite></figcaption>
+    </figure>
+    <figure class="vd">
+      <div class="mv"><video controls preload="none" playsinline poster="file/poster-social-2.jpg" aria-label="Depoimento em vídeo de @drluciorabeloortopedista da GRANDUH"><source src="file/prova-social-video2.mp4" type="video/mp4"></video></div>
+      <figcaption><blockquote><p>“Eu só aproveitei, eles cuidaram de tudo. Uma experiência sem preocupações.”</p></blockquote><cite>@drluciorabeloortopedista</cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social3.jpeg" alt="Mesa posta de um evento na GRANDUH" width="1200" height="1600" loading="lazy"></div>
+      <figcaption><blockquote><p>“Mesa posta simplesmente espetacular! Os sabores são impecáveis e o atendimento transmite acolhimento. Tudo pensado para encantar.”</p></blockquote><cite>Morgana Martins<span>encontro A Mesa com Morgana Martins</span></cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social1.jpeg" alt="Foto do evento publicada no Instagram da GRANDUH" width="1200" height="1600" loading="lazy" style="object-position:0% 50%"></div>
+      <figcaption><blockquote class="txt"><p>“Ainda sem palavras que descrevam a noite de ontem.”</p></blockquote><cite>@lgbrasil</cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social2.jpeg" alt="Foto do evento publicada no Instagram da GRANDUH" width="1200" height="1600" loading="lazy"></div>
+      <figcaption><blockquote class="txt"><p>“Simplesmente incrível.”</p></blockquote><cite>@lucineiaocker</cite></figcaption>
+    </figure>
+    <figure class="f">
+      <div class="mv"><img src="file/prova-social.jpeg" alt="Mesa de gastronomia servida em evento na GRANDUH" width="1200" height="1600" loading="lazy"></div>
+      <figcaption><blockquote class="txt"><p>“Tudo lindo e delicioso.”</p></blockquote><cite>@robertapahim</cite></figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<script>
+(() => {
+  const v = document.querySelectorAll('.dep video');
+  v.forEach(x => x.addEventListener('play', () => v.forEach(o => { if (o !== x && !o.paused) o.pause(); })));
+})();
+</script>
+
+<style>
+.passos{background:var(--marfim);color:var(--cafe);padding:72px 0}.passos .w{display:grid;gap:36px}
+.passos ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.passos li{border-top:2px solid #8a6430;padding-top:18px}
+.passos h3{color:var(--cafe);margin-bottom:8px}
+@media(max-width:900px){.passos ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.passos{padding:48px 0}.passos ol{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="passos"><div class="w"><h2>Da primeira conversa ao encerramento</h2><ol>
+  <li><h3>Conversa</h3><p>Você conta o objetivo, a data e o número de convidados.</p></li>
+  <li><h3>Visita</h3><p>Conhece o salão, a montagem e os equipamentos, com hora marcada.</p></li>
+  <li><h3>Proposta</h3><p>Recebe por escrito o que está incluído, as condições e o investimento.</p></li>
+  <li><h3>Evento</h3><p>Nossa equipe prepara, recebe, serve e opera a parte técnica.</p></li>
+</ol></div></section>
+<style>
+.faq{padding:72px 0}.faq .w{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:48px}
+.faq details{border-bottom:1px solid #4a362a}.faq details:first-child{border-top:1px solid var(--latao)}
+.faq summary{cursor:pointer;padding:19px 0;font:500 19px/1.4 Jost,sans-serif;color:var(--champ)}.faq details p{padding:0 0 22px;max-width:65ch}
+@media(max-width:820px){.faq{padding:48px 0}.faq .w{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="faq"><div class="w"><h2>Perguntas frequentes</h2><div><details open><summary>Preciso agendar para conhecer o espaço?</summary><p>Sim. A casa recebe visitas somente com hora marcada, para que nossa equipe possa atender você com calma.</p></details><details><summary>Os equipamentos estão incluídos nos eventos de empresa?</summary><p>Sim. Telão, data show, microfones e som ambiente fazem parte da estrutura do salão, com operador da nossa equipe.</p></details><details><summary>Vocês emitem nota fiscal?</summary><p>Sim. As condições de pagamento constam na proposta.</p></details><details><summary>Quantos convidados o salão recebe?</summary><p>Até 80 convidados. O serviço de buffet começa a partir de 30.</p></details><details><summary>Vocês atendem fora do espaço GRANDUH?</summary><p>Sim. Levamos o buffet e a equipe até o local escolhido. A mesa posta completa faz parte do nosso salão e não acompanha os eventos externos. A proposta detalha tudo o que será levado.</p></details><details><summary>O menu pode ser personalizado?</summary><p>Sim. O menu é definido com você, de acordo com a ocasião, o horário e o perfil dos convidados.</p></details><details><summary>Há estacionamento?</summary><p>Sim, no Casa Bella Mall, onde fica o nosso espaço.</p></details></div></div></section>
+<style>
+.vis{background:var(--marfim);color:var(--cafe);padding:72px 0}.vis .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
+.vis .t{display:flex;flex-direction:column;gap:20px}.vis ul{margin:0;padding-left:22px;display:grid;gap:10px}.vis li::marker{color:#8a6430}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-content:start}
+label{display:grid;gap:7px;font:500 17px Jost,sans-serif}label.f,form .b,form small{grid-column:1/-1}
+input,select{width:100%;min-height:52px;padding:10px 14px;font:400 17px Jost,sans-serif;color:var(--cafe);background:#fff;border:1px solid #8a7462;border-radius:4px;color-scheme:light}
+.vis :focus-visible{outline-color:#8a6430}.vis form .b{background:var(--cafe);color:var(--marfim);border-color:var(--cafe)}.vis form .b:hover{background:#47322a}
+form small{font:400 16px/1.5 Jost,sans-serif}
+@media(max-width:820px){.vis{padding:48px 0}.vis .w{grid-template-columns:minmax(0,1fr);gap:40px}}
+@media(max-width:420px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="vis" id="visita"><div class="w">
+  <div class="t">
+    <h2>Venha conhecer o espaço</h2>
+    <p>A casa recebe visitas com hora marcada, para que você tenha a atenção da nossa equipe.</p>
+    <ul><li>Conheça o salão e as montagens possíveis</li><li>Veja o telão, a projeção e o som</li><li>Converse sobre data, menu e número de convidados</li><li>Saia com o caminho da sua proposta definido</li></ul>
+  </div>
+  <form id="f">
+    <label for="tipo">Tipo de evento<select id="tipo"><option>Evento de empresa</option><option>Casamento</option><option>Formatura</option><option>Aniversário</option><option>Outro evento social</option></select></label>
+    <label for="conv">Convidados<input id="conv" type="number" inputmode="numeric" min="1" placeholder="Ex.: 50"></label>
+    <label for="data">Data prevista do evento<input id="data" type="date"></label>
+    <label for="per">Melhor período para visitar<select id="per"><option>Manhã</option><option>Tarde</option><option>A combinar</option></select></label>
+    <label class="f" for="nome">Seu nome ou empresa<input id="nome" autocomplete="name"></label>
+    <a class="b" id="env" href="https://wa.me/5563992308945?text=Ol%C3%A1!%20Quero%20agendar%20uma%20visita%20%C3%A0%20GRANDUH." data-ev="visita">Agendar visita pelo WhatsApp</a>
+    <small>Todos os campos são opcionais. O WhatsApp abre com a mensagem pronta, e você confere antes de enviar.</small>
+  </form>
+</div></section>
+</main>
+<style>
+.pe{padding:64px 0 0}
+.pe .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr) minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:start}
+.pe .l{width:190px;height:auto}
+.pe .marca{display:grid;justify-items:center;text-align:center}
+.pe .fr{margin:18px auto 24px;max-width:34ch;font:400 16px/1.55 Jost,sans-serif;color:#c9bcaa}
+.pe .k{margin:0 0 16px;font:500 13px/1 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--champ)}
+.pe ul{list-style:none;margin:0;padding:0;display:grid;gap:2px;font:400 17px/1.5 Jost,sans-serif}
+.pe li a{display:inline-flex;padding:8px 0;color:var(--marfim);text-decoration:none}
+.pe li a:hover{color:var(--champ)}
+.pe ul.redes{display:flex;gap:12px;margin:0 0 20px;padding:0}
+.pe ul.redes li a{display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid #4a362a;border-radius:50%;color:var(--champ);text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.pe ul.redes li a:hover{background:var(--latao);color:#1c120d;border-color:var(--latao)}
+.pe ul.redes svg{display:block;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pe .info li{padding:3px 0;color:#c9bcaa}
+.pe .mapa{display:block;position:relative;border-radius:8px;overflow:hidden;border:1px solid #4a362a;text-decoration:none}
+.pe .mapa img{height:230px;width:100%;object-fit:cover;object-position:50% 52%;transition:transform .4s ease}
+.pe .mapa:hover img{transform:scale(1.04)}
+.pe .mapa span{position:absolute;inset:auto 0 0;padding:10px 12px;background:linear-gradient(to top,rgba(15,9,6,.92),transparent);font:500 13px/1 Jost,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--champ)}
+.pe .c{grid-column:1/-1;margin:8px 0 0;padding:22px 0 26px;border-top:1px solid #3d2c22;font:400 15px/1.5 Jost,sans-serif;color:#9d8b78}
+.fixo{display:none}
+@media(max-width:900px){
+  .pe .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+  .pe .marca{grid-column:1/-1}
+  .pe .fr{max-width:52ch}
+}
+@media(max-width:820px){
+  .pe{padding:48px 0 0}
+  .pe .w{gap:32px}
+  .pe .l{width:170px}
+  .pe .b{width:100%;max-width:320px}
+  .pe li a{padding:12px 0}
+  .pe .mapa img{height:200px}
+  .pe .c{padding-bottom:110px}
+  .fixo{display:block;position:fixed;inset:auto 0 0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--cafe);border-top:1px solid var(--latao)}
+  .fixo .b{width:100%}
+}
+@media(max-width:520px){
+  .pe .w{grid-template-columns:minmax(0,1fr);gap:28px;justify-items:center;text-align:center}
+  .pe .marca{grid-column:auto}
+  .pe ul.redes{justify-content:center}
+  .pe .mapa,.pe .c{justify-self:stretch}
+  .pe .mapa img{height:170px}
+}
+</style>
+<footer class="pe" id="contato"><div class="w">
+  <div class="marca">
+    <img class="l" src="file/Logo4.png" alt="GRANDUH Buffet" width="990" height="778" loading="lazy">
+    <p class="fr">Buffet e espaço para eventos em Palmas, TO. Visitas somente com hora marcada, no Casa Bella Mall.</p>
+    <a class="b" href="#visita">Agendar visita</a>
+  </div>
+  <nav>
+    <p class="k">Navegação</p>
+    <ul>
+      <li><a href="#empresas">Eventos de empresa</a></li>
+      <li><a href="#formatos">Formatos</a></li>
+      <li><a href="#sociais">Eventos sociais</a></li>
+      <li><a href="#externo">Buffet externo</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#quem-somos">Quem somos</a></li>
+    </ul>
+  </nav>
+  <div>
+    <p class="k">Contato</p>
+    <ul class="redes">
+      <li><a href="https://www.instagram.com/granduh_buffet/" aria-label="Instagram da GRANDUH" title="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.1" cy="6.9" r="1"/></svg>
+      </a></li>
+      <li><a href="https://wa.me/5563992308945?text=Ol%C3%A1!%20Quero%20agendar%20uma%20visita%20%C3%A0%20GRANDUH." aria-label="Falar com a GRANDUH pelo WhatsApp" title="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.4 8.4 0 0 1-12.4 7.3L4 20.4l1.4-4.1A8.4 8.4 0 1 1 20.5 11.7Z"/><path d="M9.4 9.1c.2-.4.5-.6.5-.6s.7 0 .9.5l.7 1.6c.1.3 0 .6-.2.9l-.5.5c.4.9 1.1 1.6 2 2l.5-.5c.2-.2.5-.3.8-.2l1.6.7c.5.2.5.9.5.9s-.1.3-.5.5c-.8.4-1.9.3-3.3-.4-1.4-.7-2.6-1.9-3.3-3.3-.7-1.4-.8-2.5-.4-3.3Z"/></svg>
+      </a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Granduh+Buffet+Palmas+TO" aria-label="Localização da GRANDUH no Google Maps" title="Google Maps">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21c4.2-4.4 6.3-7.9 6.3-10.7A6.3 6.3 0 0 0 5.7 10.3C5.7 13.1 7.8 16.6 12 21Z"/><circle cx="12" cy="10.2" r="2.4"/></svg>
+      </a></li>
+    </ul>
+    <ul class="info">
+      <li>(63) 99230-8945</li>
+      <li>108 Norte, Casa Bella Mall, Palmas – TO</li>
+      <li>Visitas somente com hora marcada</li>
+    </ul>
+  </div>
+  <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Granduh+Buffet+Palmas+TO" aria-label="Abrir a localização da GRANDUH no Google Maps">
+    <img src="file/local2.jpeg" alt="Vista aérea do Casa Bella Mall e do estacionamento" width="415" height="739" loading="lazy">
+    <span>Ver no mapa</span>
+  </a>
+  <p class="c">© <span id="ano">2026</span> GRANDUH Buffet e Espaço de Eventos</p>
+</div></footer>
+<div class="fixo"><a class="b" href="#visita">Agendar visita</a></div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EventVenue","name":"GRANDUH Buffet e Espaço de Eventos","url":"https://www.granduh.com/","telephone":"+55 63 99230-8945","image":"https://www.granduh.com/file/sala-experience8.jpeg","maximumAttendeeCapacity":80,"address":{"@type":"PostalAddress","streetAddress":"108 Norte, Casa Bella Mall","addressLocality":"Palmas","addressRegion":"TO","addressCountry":"BR"},"sameAs":["https://www.instagram.com/granduh_buffet/"]}
+</script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const montar = () => {
+    const l = ['Olá! Quero agendar uma visita à GRANDUH.', 'Evento: ' + $('tipo').value];
+    if ($('conv').value) l.push('Convidados: ' + $('conv').value);
+    if ($('data').value) l.push('Data prevista: ' + $('data').value.split('-').reverse().join('/'));
+    l.push('Melhor período para a visita: ' + $('per').value);
+    if ($('nome').value.trim()) l.push('Nome: ' + $('nome').value.trim());
+    $('env').href = 'https://wa.me/5563992308945?text=' + encodeURIComponent(l.join('\n'));
+  };
+  $('f').addEventListener('input', montar);
+  $('f').addEventListener('submit', e => { e.preventDefault(); montar(); $('env').click(); });
+  montar();
+  // Conta os cliques no WhatsApp quando o Google Analytics estiver instalado
+  document.querySelectorAll('[data-ev]').forEach(a => a.addEventListener('click', () => {
+    if (window.gtag) gtag('event', 'clique_whatsapp', { origem: a.dataset.ev });
+  }));
+  // O botão fixo do celular some enquanto a primeira tela, a seção de visita ou o botão do rodapé aparecem
+  const fixo = document.querySelector('.fixo'), tela = new Set();
+  const vis = new IntersectionObserver(xs => {
+    xs.forEach(x => x.isIntersecting ? tela.add(x.target) : tela.delete(x.target));
+    fixo.style.visibility = tela.size ? 'hidden' : '';
+  });
+  vis.observe(document.querySelector('.hero .acoes'));
+  vis.observe($('visita'));
+  vis.observe(document.querySelector('.pe .marca .b'));
+  const a=document.getElementById('ano');
+  if(a)a.textContent=new Date().getFullYear();
+}
 </script>
 </body>
 </html>
